@@ -1,0 +1,25 @@
+id: cve_2011_1977
+name: ASP.NET chart file disclosure
+author: sensei0x01
+severity: high
+cve: [CVE-2011-1977]
+owasp: [A01, A03]
+cwe: 22
+mitre: [T1190, T1083]
+where: [url]
+sign_of_success: answered
+meaning: Someone used the ASP.NET chart image page to ask for other files on the server.
+next_step: If a request answered 2xx, compare its size with the file in the address. Check for a fix from 2011 (MS11-066).
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-1977
+
+patterns:
+  - 'chartimg\.axd\?[^ ]{0,200}(?:\.\.|[a-z]:[/\\]|\x00|\.config)'
+
+tests:
+  match:
+    - '/ChartImg.axd?i=..%5cweb.config'
+    - '/app/ChartImg.axd?i=c:%5cwindows%5cwin.ini'
+  ignore:
+    - '/ChartImg.axd?i=chart_0_0.png&g=1a2b'
+    - '/chart.png'

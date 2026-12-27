@@ -1,0 +1,41 @@
+id: webshell
+name: Web shell name or script run from an upload folder
+author: sensei0x01
+severity: high
+owasp: [A06]
+cwe: 434
+mitre: [T1505.003]
+where: [url]
+sign_of_success: answered
+meaning: A script with a web shell name, or in an upload folder, was requested. A web shell lets an attacker control the server.
+next_step: Find the file on disk, keep a copy, and check when it was created and by whom.
+
+patterns:
+  - '/(?:c99|r57|b374k|wso\d*|cmd|shell|webshell|alfa\w{0,8}|indoxploit|aspxspy|antak|weevely|mini|chopper|priv8|backdoor)\.(?:php\d?|phtml|phar|aspx?|ashx|asmx|jspx?|cfm)\b'
+  - '^[^?]*/(?:uploads?|te?mp|attachments|avatars?)/(?:[^?]{0,200}/)?[^/?]{1,100}\.(?:php\d?|phtml|phar|aspx?|ashx|asmx|jspx?|cfm)(?=$|[/?;])'
+  - '^[^?]*/(?:images?|img)/(?:[^?]{0,200}/)?(?!\w{0,40}(?:captcha|thumb|image|img|resize|avatar|photo|pic|index|get|show|view|banner)\w{0,40}\.)[^/?]{1,100}\.(?:php\d?|phtml|phar|aspx?|ashx|asmx|jspx?|cfm)(?=$|[/?;])'
+  - '/aspnet_client/[^?]{0,200}\.(?:aspx?|ashx|asmx)\b'
+  - '/owa/auth/(?!(?:log\w{1,10}|error\w{0,10}|expiredpassword|signout\w{0,10}|redirsuiteserviceproxy|timeout\w{0,10}|getidtoken|frowny\w{0,10})\.)[\w.-]{1,60}\.(?:aspx?|ashx)\b'
+  - '\.(?:php\d?|phtml|phar|aspx?|ashx|asmx|jspx?|cfm)\?(?:[^ ]{0,200}&)?[\w-]{1,20}=(?:whoami|uname(?: -\w{1,5})?|ifconfig|ipconfig(?: /all)?|systeminfo|tasklist|net user|cat /|ls -|dir [a-z]:)(?=$|[&;| /\w])'
+  - '=(?:d2hvYW1p|dW5hbWUg|aXBjb25maWc|aWZjb25maWc|Y2F0IC|bHMgL|bmV0IHVzZXI|cG93ZXJzaGVsb|Y21kLmV4Z|L2Jpbi9)[\w+/=]{0,400}(?=$|&)'
+  - '\.(?:php\d?|phtml|phar|aspx?|ashx|asmx|jspx?|cfm)\?(?:[^ ]{0,200}&)?(?:cmd|exec|command)='
+
+tests:
+  match:
+    - '/uploads/avatar.php'
+    - '/images/x/logo.aspx?cmd=whoami'
+    - '/c99.php'
+    - '/a/b.jsp?x=1&cmd=id'
+    - '/x7f3.php?c=whoami'
+    - '/x7f3.php?0=whoami'
+    - '/x7f3.php?q=Y2F0IC9ldGMvcGFzc3dk'
+    - '/aspnet_client/system_web/abc123.aspx'
+    - '/owa/auth/qwerty.aspx'
+  ignore:
+    - '/images/captcha.php'
+    - '/img/thumb.php?src=a.jpg'
+    - '/owa/auth/logon.aspx'
+    - '/list.php?sort=id'
+    - '/uploads/photo.jpg'
+    - '/index.php?page=2'
+    - '/shell-necklaces'

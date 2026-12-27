@@ -1,0 +1,27 @@
+id: cve_2026_58415
+name: Apache WebDAV property database request
+author: sensei0x01
+severity: medium
+cve: [CVE-2026-58415, CVE-2026-42535]
+owasp: [A01, A03]
+cwe: 552
+mitre: [T1190]
+where: [url]
+sign_of_success: answered
+meaning: Someone asked for the hidden .DAV folder, where Apache keeps WebDAV properties.
+next_step: If a request answered 2xx, the property database was readable. Update to Apache 2.4.69 or newer.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58415
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-42535
+
+patterns:
+  - '/\.dav(?=$|[/?])'
+
+tests:
+  match:
+    - '/.DAV/'
+    - '/files/.DAV/report.pdf.dir'
+  ignore:
+    - '/dav/files'
+    - '/.dave'

@@ -1,0 +1,28 @@
+id: deserialization
+name: Unsafe deserialization payload
+author: sensei0x01
+severity: high
+owasp: [A08]
+cwe: 502
+mitre: [T1190]
+where: [url, headers]
+meaning: The request carries a serialized object, which can run code when it is loaded.
+next_step: Find out whether the endpoint deserializes input, and look for new processes.
+
+patterns:
+  - '\bO:\d{1,4}:"[\w\\\\]{1,120}":\d'
+  - '\brO0AB[\w/+= -]{4}'
+  - '\baced0005'
+  - '\bAAEAAAD/{2}'
+  - '!!python/'
+  - '_\$\$ND_FUNC\$\$_'
+  - '\bgASV[\w/+=-]{4}'
+
+tests:
+  match:
+    - '/p?d=O:8:%22stdClass%22:1:%7Bs:1:%22a%22%3Bi:1%3B%7D'
+    - '/p?d=rO0ABXNyABFqYXZh'
+    - '/p?d=!!python/object/apply:os.system'
+  ignore:
+    - '/p?d=O:8'
+    - '/p?token=abcdef'

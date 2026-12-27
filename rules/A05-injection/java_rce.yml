@@ -1,0 +1,27 @@
+id: java_rce
+name: Java / OGNL / Spring4Shell code execution
+author: sensei0x01
+severity: critical
+owasp: [A05, A03]
+cwe: 94
+mitre: [T1190, T1059]
+where: [url, headers]
+meaning: Someone tried to run code through a Java framework such as Struts or Spring.
+next_step: Check the framework version, and look for new JSP files and child processes of the Java service.
+
+patterns:
+  - 'class\.module\.classloader'
+  - 'java\.lang\.(?:runtime|processbuilder)'
+  - 'getruntime\('
+  - 'ognl\.'
+  - '#_memberaccess'
+  - 'T\(java\.'
+
+tests:
+  match:
+    - '/?class.module.classLoader.resources.context=x'
+    - '/?q=T(java.lang.Runtime).getRuntime().exec(''id'')'
+    - '/x.action?redirect:%24%7B%23_memberAccess%7D'
+  ignore:
+    - '/docs/java/classes'
+    - '/search?q=java+runtime+error'

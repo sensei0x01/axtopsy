@@ -1,0 +1,28 @@
+id: cve_2011_4963
+name: Windows folder name bypass
+author: sensei0x01
+severity: medium
+cve: [CVE-2011-4963]
+owasp: [A01, A03]
+cwe: 22
+mitre: [T1190]
+where: [url]
+sign_of_success: answered
+meaning: Someone added a Windows stream name to a folder, to get past access rules for that folder. This affected nginx on Windows.
+next_step: Check whether the folder is protected, and whether the client got a 2xx answer.
+references:
+  - https://nginx.org/en/security_advisories.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-4963
+
+patterns:
+  - '::\$(?:index_allocation|data)\b'
+  - ':\$i30:\$index_allocation'
+
+tests:
+  match:
+    - '/admin::$INDEX_ALLOCATION/'
+    - '/bin:$i30:$INDEX_ALLOCATION/x'
+    - '/index.php::$DATA'
+  ignore:
+    - '/a::b'
+    - '/price$data'

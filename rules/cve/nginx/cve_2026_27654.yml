@@ -1,0 +1,27 @@
+id: cve_2026_27654
+name: nginx WebDAV copy or move
+author: sensei0x01
+severity: medium
+cve: [CVE-2026-27654]
+owasp: [A01, A03]
+cwe: 122
+mitre: [T1190]
+where: [url]
+method: [COPY, MOVE]
+meaning: Someone sent a WebDAV COPY or MOVE request. In nginx before 1.28.3 it can overflow memory or change files outside the website.
+next_step: Check whether nginx has dav_methods with alias. Normal WebDAV programs send these requests too.
+references:
+  - https://nginx.org/en/security_advisories.html
+  - https://my.f5.com/manage/s/article/K000160382
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-27654
+
+patterns:
+  - '^/'
+
+tests:
+  match:
+    - 'COPY /files/a.txt 201'
+    - 'MOVE /dav/x 502'
+  ignore:
+    - 'GET /files/a.txt 200'
+    - 'PUT /dav/x 201'

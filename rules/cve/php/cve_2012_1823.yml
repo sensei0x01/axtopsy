@@ -1,0 +1,28 @@
+id: cve_2012_1823
+name: PHP-CGI option injection
+author: sensei0x01
+severity: critical
+cve: [CVE-2012-1823]
+owasp: [A05, A03]
+cwe: 88
+mitre: [T1190, T1059]
+where: [url]
+meaning: Someone passed command line options to PHP through the address, which can show source code or run code on servers that use PHP as CGI.
+next_step: Check whether PHP runs as CGI. Look at POST requests from this client and for new processes.
+references:
+  - https://www.akamai.com/de/blog/security-research/2024-php-exploit-cve-one-day-after-disclosure
+  - https://nvd.nist.gov/vuln/detail/CVE-2012-1823
+
+patterns:
+  - '\?\s*-(?:s|n|i|w)(?=$|\s)'
+  - '\?\s*-{1,2}(?:d|define)\s*\w{3,60}(?:\.\w{1,60})?\s*='
+
+tests:
+  match:
+    - '/index.php?-s'
+    - '/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input'
+    - '/cgi-bin/php?%2D%64+safe_mode%3Doff'
+  ignore:
+    - '/?-1'
+    - '/list?sort=-size'
+    - '/index.php?-side=left'

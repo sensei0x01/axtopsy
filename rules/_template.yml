@@ -1,0 +1,30 @@
+# Copy this file, rename it to <id>.yml, and put it in the folder of its main
+# OWASP category. Files that start with "_" are not loaded.
+# Every field is explained in rules/README.md.
+
+id: my_rule
+name: Short name shown in the report
+author: your-github-name
+severity: medium                # critical, high, medium or low
+owasp: [A05]                    # optional: OWASP Top 10:2025
+cwe: 89                         # optional: number only
+# cve: [CVE-2026-12345]         # optional: only for a known flaw
+mitre: [T1190]                  # optional: ATT&CK technique IDs
+where: [url]                    # url, raw_url, headers
+# method: [PROPFIND]            # optional: only these HTTP methods
+# status: [416]                 # optional: only these status codes
+meaning: One plain sentence that says what the sender tried to do.
+next_step: One plain sentence that says what an analyst should check next.
+references:                     # optional
+  - https://example.org/advisory
+
+patterns:                       # a match on any line is a hit
+  - '/vulnerable\.php\?debug='
+
+tests:
+  match:                        # at least 2 requests that must be found
+    - '/vulnerable.php?debug=1'
+    - '/app/vulnerable.php?debug=true'
+  ignore:                       # at least 2 similar requests that must not be
+    - '/vulnerable.php'
+    - '/blog/vulnerable-php-debug'

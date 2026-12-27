@@ -1,0 +1,26 @@
+id: cve_2012_3499
+name: Script injection in Apache status pages
+author: sensei0x01
+severity: medium
+cve: [CVE-2012-3499, CVE-2012-4558]
+owasp: [A05, A03]
+cwe: 79
+mitre: [T1189, T1059.007]
+where: [url]
+meaning: Someone put HTML or quotes in the address of an Apache status or balancer page, so that a script would run for an administrator who opens it.
+next_step: Check whether these pages are public, and who opened them after this request.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2012-3499
+  - https://nvd.nist.gov/vuln/detail/CVE-2012-4558
+
+patterns:
+  - '/(?:server-status|server-info|balancer-manager|ldap-status)\b[^ ]{0,300}[<>"]'
+
+tests:
+  match:
+    - '/balancer-manager?b=%22%3E%3Cscript%3E'
+    - '/server-info?%3Cimg%20src=x%3E'
+  ignore:
+    - '/balancer-manager?b=balancer1'
+    - '/docs/server-status-page'

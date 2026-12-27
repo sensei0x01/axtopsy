@@ -1,0 +1,22 @@
+id: open_proxy
+name: Open proxy probe
+author: sensei0x01
+severity: low
+owasp: [A01]
+cwe: 441
+mitre: [T1090.002]
+where: [raw_url]
+only_if_answered: true
+meaning: Someone tested whether the server forwards traffic to other sites.
+next_step: Repeat the request in a test, and make sure that proxying is off.
+
+patterns:
+  - '^(?:https?|ftp)://'
+
+tests:
+  match:
+    - 'http://evil.example/'
+    - 'ftp://evil.example/a'
+  ignore:
+    - '/http://a'
+    - '/go?u=http://a.example/'

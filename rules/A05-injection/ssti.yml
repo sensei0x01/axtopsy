@@ -1,0 +1,24 @@
+id: ssti
+name: Template injection
+author: sensei0x01
+severity: medium
+owasp: [A05]
+cwe: 94
+mitre: [T1190, T1059]
+where: [url]
+meaning: Someone tested whether the site evaluates template code, which can lead to running commands.
+next_step: Look for the calculated result in the answer, such as 49 for 7*7.
+
+patterns:
+  - '\{\{.{1,80}\}\}'
+  - '[$#]\{\s*\d+\s*\*\s*\d+'
+  - '<%=.{0,80}%>'
+
+tests:
+  match:
+    - '/p?n={{7*7}}'
+    - '/p?n=${7*7}'
+    - '/p?n=%3C%25=%207*7%20%25%3E'
+  ignore:
+    - '/p?n=%7B%22a%22:1%7D'
+    - '/math?q=2*(3)'

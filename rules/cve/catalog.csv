@@ -1,0 +1,497 @@
+cve,product,published,known_exploited,status,rule,reason,title
+CVE-2011-0419,Apache,2011-05-16,,rule,cve_2011_0419,,Stack consumption vulnerability in the fnmatch implementation in apr_fnmatch.c in the Apache Portable Runtime (APR) library before 1.4.3 and the ...
+CVE-2011-0664,ASP.NET,2011-06-16,,no rule,,local,"Microsoft .NET Framework 2.0 SP1 and SP2, 3.5 Gold and SP1, 3.5.1, and 4.0, and Silverlight 4 before 4.0.60531.0, does not properly validate ..."
+CVE-2011-1176,Apache,2011-03-29,,no rule,,local,The configuration merger in itk.c in the Steinar H. Gunderson mpm-itk Multi-Processing Module 2.2.11-01 and 2.2.11-02 for the Apache HTTP Server does ...
+CVE-2011-1253,ASP.NET,2011-10-12,,no rule,,local,"Microsoft .NET Framework 1.0 SP3, 1.1 SP1, 2.0 SP2, 3.5.1, and 4, and Silverlight 4 before 4.0.60831, does not properly restrict inheritance, which ..."
+CVE-2011-1271,ASP.NET,2011-05-10,,no rule,,local,"The JIT compiler in Microsoft .NET Framework 3.5 Gold and SP1, 3.5.1, and 4.0, when IsJITOptimizerDisabled is false, does not properly handle ..."
+CVE-2011-1928,Apache,2011-05-24,,no rule,,undisclosed,"The fnmatch implementation in apr_fnmatch.c in the Apache Portable Runtime (APR) library 1.4.3 and 1.4.4, and the Apache HTTP Server 2.2.18, allows ..."
+CVE-2011-1977,ASP.NET,2011-08-10,,rule,cve_2011_1977,,"The ASP.NET Chart controls in Microsoft .NET Framework 4, and Chart Control for Microsoft .NET Framework 3.5 SP1, do not properly verify functions in ..."
+CVE-2011-1978,ASP.NET,2011-08-10,,no rule,,local,"Microsoft .NET Framework 2.0 SP2, 3.5.1, and 4 does not properly validate the System.Net.Sockets trust level, which allows remote attackers to obtain ..."
+CVE-2011-3192,Apache,2011-08-29,,no rule,,header,"The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of ..."
+CVE-2011-3348,Apache,2011-09-19,,no rule,,ordinary,"The mod_proxy_ajp module in the Apache HTTP Server before 2.2.21, when used with mod_proxy_balancer in certain configurations, allows remote ..."
+CVE-2011-3368,Apache,2011-10-05,,rule,cve_2011_3368,,"The mod_proxy module in the Apache HTTP Server 1.3.x through 1.3.42, 2.0.x through 2.0.64, and 2.2.x through 2.2.21 does not properly interact with ..."
+CVE-2011-3414,ASP.NET,2011-12-30,,no rule,,body,"The CaseInsensitiveHashProvider.getHashCode function in the HashTable implementation in the ASP.NET subsystem in Microsoft .NET Framework 1.1 SP1, ..."
+CVE-2011-3415,ASP.NET,2011-12-30,,rule,cve_2011_3415,,"Open redirect vulnerability in the Forms Authentication feature in the ASP.NET subsystem in Microsoft .NET Framework 2.0 SP2, 3.5 SP1, 3.5.1, and 4.0 ..."
+CVE-2011-3416,ASP.NET,2011-12-30,,no rule,,body,"The Forms Authentication feature in the ASP.NET subsystem in Microsoft .NET Framework 1.1 SP1, 2.0 SP2, 3.5 SP1, 3.5.1, and 4.0 allows remote ..."
+CVE-2011-3417,ASP.NET,2011-12-30,,no rule,,header,"The Forms Authentication feature in the ASP.NET subsystem in Microsoft .NET Framework 1.1 SP1, 2.0 SP2, 3.5 SP1, 3.5.1, and 4.0, when sliding expiry ..."
+CVE-2011-3607,Apache,2011-11-08,,no rule,,local,"Integer overflow in the ap_pregsub function in server/util.c in the Apache HTTP Server 2.0.x through 2.0.64 and 2.2.x through 2.2.21, when the ..."
+CVE-2011-3639,Apache,2011-11-30,,rule,cve_2011_3368,,"The mod_proxy module in the Apache HTTP Server 2.0.x through 2.0.64 and 2.2.x before 2.2.18, when the Revision 1179239 patch is in place, does not ..."
+CVE-2011-4315,nginx,2011-12-08,,no rule,,upstream,Heap-based buffer overflow in compression-pointer processing in core/ngx_resolver.c in nginx before 1.0.10 allows remote resolvers to cause a denial ...
+CVE-2011-4317,Apache,2011-11-30,,rule,cve_2011_3368,,"The mod_proxy module in the Apache HTTP Server 1.3.x through 1.3.42, 2.0.x through 2.0.64, and 2.2.x through 2.2.21, when the Revision 1179239 patch ..."
+CVE-2011-4415,Apache,2011-11-08,,no rule,,local,"The ap_pregsub function in server/util.c in the Apache HTTP Server 2.0.x through 2.0.64 and 2.2.x through 2.2.21, when the mod_setenvif module is ..."
+CVE-2011-4963,nginx,2012-07-26,,rule,cve_2011_4963,,nginx/Windows 1.3.x before 1.3.1 and 1.2.x before 1.2.1 allows remote attackers to bypass intended access restrictions and access restricted files ...
+CVE-2011-4968,nginx,2019-11-19,,no rule,,upstream,nginx http proxy module does not verify peer identity of https origin server which could facilitate man-in-the-middle attack (MITM)
+CVE-2012-0014,ASP.NET,2012-02-14,,no rule,,local,"Microsoft .NET Framework 2.0 SP2, 3.5.1, and 4, and Silverlight 4 before 4.1.10111, does not properly restrict access to memory associated with ..."
+CVE-2012-0015,ASP.NET,2012-02-14,,no rule,,local,"Microsoft .NET Framework 2.0 SP2 and 3.5.1 does not properly calculate the length of an unspecified buffer, which allows remote attackers to execute ..."
+CVE-2012-0021,Apache,2012-01-28,,no rule,,header,"The log_cookie function in mod_log_config.c in the mod_log_config module in the Apache HTTP Server 2.2.17 through 2.2.21, when a threaded MPM is ..."
+CVE-2012-0031,Apache,2012-01-18,,no rule,,local,scoreboard.c in the Apache HTTP Server 2.2.21 and earlier might allow local users to cause a denial of service (daemon crash during shutdown) or ...
+CVE-2012-0053,Apache,2012-01-28,,no rule,,header,protocol.c in the Apache HTTP Server 2.2.x through 2.2.21 does not properly restrict header information during construction of Bad Request (aka 400) ...
+CVE-2012-0163,ASP.NET,2012-04-10,,no rule,,local,"Microsoft .NET Framework 1.0 SP3, 1.1 SP1, 2.0 SP2, 3.5, 3.5.1, 4, and 4.5 does not properly validate function parameters, which allows remote ..."
+CVE-2012-0883,Apache,2012-04-18,,no rule,,local,"envvars (aka envvars-std) in the Apache HTTP Server before 2.4.2 places a zero-length directory name in the LD_LIBRARY_PATH, which allows local users ..."
+CVE-2012-1180,nginx,2012-04-17,,no rule,,upstream,Use-after-free vulnerability in nginx before 1.0.14 and 1.1.x before 1.1.17 allows remote HTTP servers to obtain sensitive information from process ...
+CVE-2012-1181,Apache,2012-03-19,,no rule,,ordinary,fcgid_spawn_ctl.c in the mod_fcgid module 2.3.6 for the Apache HTTP Server does not recognize the FcgidMaxProcessesPerClass directive for a virtual ...
+CVE-2012-1823,PHP,2012-05-11,yes,rule,cve_2012_1823,,"sapi/cgi/cgi_main.c in PHP before 5.3.12 and 5.4.x before 5.4.2, when configured as a CGI script (aka php-cgi), does not properly handle query ..."
+CVE-2012-2089,nginx,2012-04-17,,no rule,,file,"Buffer overflow in ngx_http_mp4_module.c in the ngx_http_mp4_module module in nginx 1.0.7 through 1.0.14 and 1.1.3 through 1.1.18, when the mp4 ..."
+CVE-2012-2531,IIS,2012-11-14,,no rule,,local,"Microsoft Internet Information Services (IIS) 7.5 uses weak permissions for the Operational log, which allows local users to discover credentials by ..."
+CVE-2012-2532,IIS,2012-11-14,,no rule,,not_http,"Microsoft FTP Service 7.0 and 7.5 for Internet Information Services (IIS) processes unspecified commands before TLS is enabled for a session, which ..."
+CVE-2012-2687,Apache,2012-08-22,,no rule,,file,Multiple cross-site scripting (XSS) vulnerabilities in the make_variant_list function in mod_negotiation.c in the mod_negotiation module in the ...
+CVE-2012-3499,Apache,2013-02-26,,rule,cve_2012_3499,,Multiple cross-site scripting (XSS) vulnerabilities in the Apache HTTP Server 2.2.x before 2.2.24-dev and 2.4.x before 2.4.4 allow remote attackers ...
+CVE-2012-3502,Apache,2012-08-22,,no rule,,upstream,The proxy functionality in (1) mod_proxy_ajp.c in the mod_proxy_ajp module and (2) mod_proxy_http.c in the mod_proxy_http module in the Apache HTTP ...
+CVE-2012-4557,Apache,2012-11-30,,no rule,,ordinary,The mod_proxy_ajp module in the Apache HTTP Server 2.2.12 through 2.2.21 places a worker node into an error state upon detection of a long ...
+CVE-2012-4558,Apache,2013-02-26,,rule,cve_2012_3499,,Multiple cross-site scripting (XSS) vulnerabilities in the balancer_handler function in the manager interface in mod_proxy_balancer.c in the ...
+CVE-2013-1048,Apache,2013-03-06,,no rule,,local,"The Debian apache2ctl script in the apache2 package squeeze before 2.2.16-6+squeeze11, wheezy before 2.2.22-13, and sid before 2.2.22-13 for the ..."
+CVE-2013-1305,IIS,2013-05-15,,no rule,,header,"HTTP.sys in Microsoft Windows 8, Windows Server 2012, and Windows RT allows remote attackers to cause a denial of service (infinite loop) via a ..."
+CVE-2013-1862,Apache,2013-06-10,,rule,cve_2013_1862,,mod_rewrite.c in the mod_rewrite module in the Apache HTTP Server 2.2.x before 2.2.25 writes data to a log file without sanitizing non-printable ...
+CVE-2013-1896,Apache,2013-07-10,,no rule,,body,"mod_dav.c in the Apache HTTP Server before 2.2.25 does not properly determine whether DAV is enabled for a URI, which allows remote attackers to ..."
+CVE-2013-2028,nginx,2013-07-18,,no rule,,body,The ngx_http_parse_chunked function in http/ngx_http_parse.c in nginx 1.3.9 through 1.4.0 allows remote attackers to cause a denial of service ...
+CVE-2013-2070,nginx,2013-07-18,,no rule,,upstream,"http/modules/ngx_http_proxy_module.c in nginx 1.1.4 through 1.2.8 and 1.3.0 through 1.4.0, when proxy_pass is used with untrusted HTTP servers, ..."
+CVE-2013-2249,Apache,2013-07-23,,no rule,,undisclosed,mod_session_dbd.c in the mod_session_dbd module in the Apache HTTP Server before 2.4.5 proceeds with save operations for a session without ...
+CVE-2013-3195,ASP.NET,2013-10-09,,no rule,,body,"The DSA_InsertItem function in Comctl32.dll in the Windows common control library in Microsoft Windows XP SP2, Windows Server 2003 SP2, Windows Vista ..."
+CVE-2013-4352,Apache,2014-07-20,,no rule,,undisclosed,"The cache_invalidate function in modules/cache/cache_storage.c in the mod_cache module in the Apache HTTP Server 2.4.6, when a caching forward proxy ..."
+CVE-2013-4365,Apache,2013-10-17,,no rule,,upstream,Heap-based buffer overflow in the fcgid_header_bucket_read function in fcgid_bucket.c in the mod_fcgid module before 2.3.9 for the Apache HTTP Server ...
+CVE-2013-4547,nginx,2013-11-23,,rule,cve_2013_4547,,nginx 0.8.41 through 1.4.3 and 1.5.x before 1.5.7 allows remote attackers to bypass intended restrictions via an unescaped space character in a URI.
+CVE-2013-5042,ASP.NET,2013-12-11,,no rule,,undisclosed,"Cross-site scripting (XSS) vulnerability in Microsoft ASP.NET SignalR 1.1.x before 1.1.4 and 2.0.x before 2.0.1, and Visual Studio Team Foundation ..."
+CVE-2013-5704,Apache,2014-04-15,,no rule,,body,"The mod_headers module in the Apache HTTP Server 2.2.22 allows remote attackers to bypass ""RequestHeader unset"" directives by placing a header in the ..."
+CVE-2013-6438,Apache,2014-03-18,,no rule,,body,The dav_xml_get_cdata function in main/util.c in the mod_dav module in the Apache HTTP Server before 2.4.8 does not properly remove whitespace ...
+CVE-2014-0088,nginx,2014-04-29,,no rule,,connection,"The SPDY implementation in the ngx_http_spdy_module module in nginx 1.5.10 before 1.5.11, when running on a 32-bit platform, allows remote attackers ..."
+CVE-2014-0098,Apache,2014-03-18,,no rule,,header,The log_cookie function in mod_log_config.c in the mod_log_config module in the Apache HTTP Server before 2.4.8 allows remote attackers to cause a ...
+CVE-2014-0117,Apache,2014-07-20,,no rule,,header,"The mod_proxy module in the Apache HTTP Server 2.4.x before 2.4.10, when a reverse proxy is enabled, allows remote attackers to cause a denial of ..."
+CVE-2014-0118,Apache,2014-07-20,,no rule,,body,"The deflate_in_filter function in mod_deflate.c in the mod_deflate module in the Apache HTTP Server before 2.4.10, when request body decompression is ..."
+CVE-2014-0133,nginx,2014-03-28,,no rule,,connection,Heap-based buffer overflow in the SPDY implementation in nginx 1.3.15 before 1.4.7 and 1.5.x before 1.5.12 allows remote attackers to execute ...
+CVE-2014-0226,Apache,2014-07-20,,no rule,,ordinary,Race condition in the mod_status module in the Apache HTTP Server before 2.4.10 allows remote attackers to cause a denial of service (heap-based ...
+CVE-2014-0231,Apache,2014-07-20,,no rule,,ordinary,"The mod_cgid module in the Apache HTTP Server before 2.4.10 does not have a timeout mechanism, which allows remote attackers to cause a denial of ..."
+CVE-2014-0253,ASP.NET,2014-02-12,,no rule,,connection,"Microsoft .NET Framework 1.1 SP1, 2.0 SP2, 3.5, 3.5.1, 4, 4.5, and 4.5.1 does not properly determine TCP connection states, which allows remote ..."
+CVE-2014-3523,Apache,2014-07-20,,no rule,,connection,"Memory leak in the winnt_accept function in server/mpm/winnt/child.c in the WinNT MPM in the Apache HTTP Server 2.4.x before 2.4.10 on Windows, when ..."
+CVE-2014-3556,nginx,2014-12-29,,no rule,,not_http,The STARTTLS implementation in mail/ngx_mail_smtp_handler.c in the SMTP proxy in nginx 1.5.x and 1.6.x before 1.6.1 and 1.7.x before 1.7.4 does not ...
+CVE-2014-3581,Apache,2014-10-10,,no rule,,upstream,The cache_merge_headers_out function in modules/cache/cache_util.c in the mod_cache module in the Apache HTTP Server before 2.4.11 allows remote ...
+CVE-2014-3583,Apache,2014-12-15,,no rule,,upstream,The handle_headers function in mod_proxy_fcgi.c in the mod_proxy_fcgi module in the Apache HTTP Server 2.4.10 allows remote FastCGI servers to cause ...
+CVE-2014-3616,nginx,2014-12-08,,no rule,,connection,"nginx 0.5.6 through 1.7.4, when using the same shared ssl_session_cache or ssl_session_ticket_key for multiple servers, can reuse a cached SSL ..."
+CVE-2014-4072,ASP.NET,2014-09-10,,no rule,,body,"Microsoft .NET Framework 1.1 SP1, 2.0 SP2, 3.0 SP2, 3.5, 3.5.1, 4, 4.5, 4.5.1, and 4.5.2 does not properly use a hash table for request data, which ..."
+CVE-2014-4075,ASP.NET,2014-10-15,,no rule,,undisclosed,Cross-site scripting (XSS) vulnerability in System.Web.Mvc.dll in Microsoft ASP.NET Model View Controller (MVC) 2.0 through 5.1 allows remote ...
+CVE-2014-4078,IIS,2014-11-11,,no rule,,setup,The IP Security feature in Microsoft Internet Information Services (IIS) 8.0 and 8.5 does not properly process wildcard allow and deny rules for ...
+CVE-2014-8109,Apache,2014-12-29,,no rule,,setup,mod_lua.c in the mod_lua module in the Apache HTTP Server 2.3.x and 2.4.x through 2.4.10 does not support an httpd configuration in which the same ...
+CVE-2015-0228,Apache,2015-03-08,,no rule,,body,The lua_websocket_read function in lua_request.c in the mod_lua module in the Apache HTTP Server through 2.4.12 allows remote attackers to cause a ...
+CVE-2015-0253,Apache,2015-07-20,,no rule,,ordinary,"The read_request_line function in server/protocol.c in the Apache HTTP Server 2.4.12 does not initialize the protocol structure member, which allows ..."
+CVE-2015-1635,IIS,2015-04-14,yes,rule,cve_2015_1635,,"HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers ..."
+CVE-2015-1648,ASP.NET,2015-04-14,,no rule,,undisclosed,"ASP.NET in Microsoft .NET Framework 1.1 SP1, 2.0 SP2, 3.5, 3.5.1, 4, 4.5, 4.5.1, and 4.5.2, when the customErrors configuration is disabled, allows ..."
+CVE-2015-2526,ASP.NET,2015-09-09,,no rule,,undisclosed,"Microsoft .NET Framework 4.5, 4.5.1, 4.5.2, and 4.6 allows remote attackers to cause a denial of service to an ASP.NET web site via crafted requests, ..."
+CVE-2015-3183,Apache,2015-07-20,,no rule,,body,"The chunked transfer coding implementation in the Apache HTTP Server before 2.4.14 does not properly parse chunk headers, which allows remote ..."
+CVE-2015-3185,Apache,2015-07-20,,no rule,,ordinary,The ap_some_auth_required function in server/request.c in the Apache HTTP Server 2.4.x before 2.4.14 does not consider that a Require directive may ...
+CVE-2015-6099,ASP.NET,2015-11-11,,no rule,,undisclosed,"Cross-site scripting (XSS) vulnerability in ASP.NET in Microsoft .NET Framework 4, 4.5, 4.5.1, 4.5.2, and 4.6 allows remote attackers to inject ..."
+CVE-2016-0150,IIS,2016-04-12,,no rule,,connection,"HTTP.sys in Microsoft Windows 10 Gold and 1511 allows remote attackers to cause a denial of service (system hang) via crafted HTTP 2.0 requests, aka ..."
+CVE-2016-0152,IIS,2016-05-11,,no rule,,local,"Internet Information Services (IIS) in Microsoft Windows Vista SP2 and Server 2008 SP2 mishandles library loading, which allows local users to gain ..."
+CVE-2016-0736,Apache,2017-07-27,,no rule,,header,"In Apache HTTP Server versions 2.4.0 to 2.4.23, mod_session_crypto was encrypting its data/cookie using the configured ciphers with possibly either ..."
+CVE-2016-0742,nginx,2016-02-15,,no rule,,upstream,The resolver in nginx before 1.8.1 and 1.9.x before 1.9.10 allows remote attackers to cause a denial of service (invalid pointer dereference and ...
+CVE-2016-0746,nginx,2016-02-15,,no rule,,upstream,Use-after-free vulnerability in the resolver in nginx 0.6.18 through 1.8.0 and 1.9.x before 1.9.10 allows remote attackers to cause a denial of ...
+CVE-2016-0747,nginx,2016-02-15,,no rule,,upstream,"The resolver in nginx before 1.8.1 and 1.9.x before 1.9.10 does not properly limit CNAME resolution, which allows remote attackers to cause a denial ..."
+CVE-2016-1546,Apache,2016-07-06,,no rule,,connection,"The Apache HTTP Server 2.4.17 and 2.4.18, when mod_http2 is enabled, does not limit the number of simultaneous stream workers for a single HTTP/2 ..."
+CVE-2016-2161,Apache,2017-07-27,,no rule,,header,"In Apache HTTP Server versions 2.4.0 to 2.4.23, malicious input to mod_auth_digest can cause the server to crash, and each instance continues to ..."
+CVE-2016-4450,nginx,2016-06-07,,no rule,,body,os/unix/ngx_files.c in nginx before 1.10.1 and 1.11.x before 1.11.1 allows remote attackers to cause a denial of service (NULL pointer dereference ...
+CVE-2016-4975,Apache,2018-08-14,,rule,cve_2016_4975,,mod_userdir CRLF injection
+CVE-2016-4979,Apache,2016-07-06,,no rule,,connection,"The Apache HTTP Server 2.4.18 through 2.4.20, when mod_http2 and mod_ssl are enabled, does not properly recognize the ""SSLVerifyClient require"" ..."
+CVE-2016-5387,Apache,2016-07-19,,no rule,,header,The Apache HTTP Server through 2.4.23 follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted ...
+CVE-2016-8740,Apache,2016-12-05,,no rule,,connection,"The mod_http2 module in the Apache HTTP Server 2.4.17 through 2.4.23, when the Protocols configuration includes h2 or h2c, does not restrict ..."
+CVE-2016-8743,Apache,2017-07-27,,no rule,,header,"Apache HTTP Server, in all releases prior to 2.2.32 and 2.4.25, was liberal in the whitespace accepted from requests and sent in response lines and ..."
+CVE-2017-0055,IIS,2017-03-17,,rule,cve_2017_0055,,Microsoft Internet Information Server (IIS) in Windows Vista SP2; Windows Server 2008 SP2 and R2; Windows 7 SP1; Windows 8.1; Windows Server 2012 ...
+CVE-2017-0247,ASP.NET,2017-05-12,,no rule,,undisclosed,A denial of service vulnerability exists when the ASP.NET Core fails to properly validate web requests
+CVE-2017-0249,ASP.NET,2017-05-12,,no rule,,undisclosed,An elevation of privilege vulnerability exists when the ASP.NET Core fails to properly sanitize web requests.
+CVE-2017-0256,ASP.NET,2017-05-12,,no rule,,undisclosed,A spoofing vulnerability exists when the ASP.NET Core fails to properly sanitize web requests.
+CVE-2017-3167,Apache,2017-06-20,,no rule,,ordinary,"In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, use of the ap_get_basic_auth_pw() by third-party modules outside of the authentication ..."
+CVE-2017-3169,Apache,2017-06-20,,no rule,,connection,"In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, mod_ssl may dereference a NULL pointer when third-party modules call ..."
+CVE-2017-7269,IIS,2017-03-27,yes,rule,cve_2017_7269,,Buffer overflow in the ScStoragePathFromUrl function in the WebDAV service in Internet Information Services (IIS) 6.0 in Microsoft Windows Server ...
+CVE-2017-7529,nginx,2017-07-13,,no rule,,header,Nginx versions since 0.5.6 up to and including 1.13.2 are vulnerable to integer overflow vulnerability in nginx range filter module resulting into ...
+CVE-2017-7659,Apache,2017-07-26,,no rule,,connection,"A maliciously constructed HTTP/2 request could cause mod_http2 in Apache HTTP Server 2.4.24, 2.4.25 to dereference a NULL pointer and crash the ..."
+CVE-2017-7668,Apache,2017-06-20,,no rule,,header,"The HTTP strict parsing changes added in Apache httpd 2.2.32 and 2.4.24 introduced a bug in token list parsing, which allows ap_find_token() to ..."
+CVE-2017-7679,Apache,2017-06-20,,no rule,,upstream,"In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, mod_mime can read one byte past the end of a buffer when sending a malicious ..."
+CVE-2017-8582,IIS,2017-07-11,,no rule,,undisclosed,"HTTP.sys in Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and R2, Windows RT 8.1, Windows 10 ..."
+CVE-2017-8700,ASP.NET,2017-11-15,,no rule,,header,"ASP.NET Core 1.0, 1.1, and 2.0 allow an attacker to bypass Cross-origin Resource Sharing (CORS) configurations and retrieve normally restricted ..."
+CVE-2017-9788,Apache,2017-07-13,,no rule,,header,"In Apache httpd before 2.2.34 and 2.4.x before 2.4.27, the value placeholder in [Proxy-]Authorization headers of type 'Digest' was not initialized or ..."
+CVE-2017-9789,Apache,2017-07-13,,no rule,,connection,"When under stress, closing many connections, the HTTP/2 handling code in Apache httpd 2.4.26 would sometimes access memory after it has been freed, ..."
+CVE-2017-9798,Apache,2017-09-18,,no rule,,ordinary,"Apache httpd allows remote attackers to read secret data from process memory if the Limit directive can be set in a user's .htaccess file, or if ..."
+CVE-2017-11879,ASP.NET,2017-11-15,,no rule,,undisclosed,ASP.NET Core 2.0 allows an attacker to steal log-in session information such as cookies or authentication tokens via a specially crafted URL aka ...
+CVE-2017-12171,Apache,2018-07-26,,no rule,,ordinary,"A regression was found in the Red Hat Enterprise Linux 6.9 version of httpd 2.2.15-60, causing comments in the ""Allow"" and ""Deny"" configuration lines ..."
+CVE-2017-15710,Apache,2018-03-26,,no rule,,header,"In Apache httpd 2.0.23 to 2.0.65, 2.2.0 to 2.2.34, and 2.4.0 to 2.4.29, mod_authnz_ldap, if configured with AuthLDAPCharsetConfig, uses the ..."
+CVE-2017-15715,Apache,2018-03-26,,rule,cve_2017_15715,,"In Apache httpd 2.4.0 to 2.4.29, the expression specified in <FilesMatch> could match '$' to a newline character in a malicious filename, rather than ..."
+CVE-2017-20005,nginx,2021-06-06,,no rule,,file,"NGINX before 1.13.6 has a buffer overflow for years that exceed four digits, as demonstrated by a file with a modification date in 1969 that causes ..."
+CVE-2018-0784,ASP.NET,2018-01-10,,no rule,,undisclosed,"ASP.NET Core 1.0. 1.1, and 2.0 allow an elevation of privilege vulnerability due to the ASP.NET Core project templates, aka ""ASP.NET Core Elevation ..."
+CVE-2018-0785,ASP.NET,2018-01-10,,no rule,,body,"ASP.NET Core 1.0. 1.1, and 2.0 allow a cross site request forgery vulnerability due to the ASP.NET Core project templates, aka ""ASP.NET Core Cross ..."
+CVE-2018-0787,ASP.NET,2018-03-14,,no rule,,undisclosed,"ASP.NET Core 1.0. 1.1, and 2.0 allow an elevation of privilege vulnerability due to how web applications that are created from templates validate web ..."
+CVE-2018-0808,ASP.NET,2018-03-14,,no rule,,undisclosed,"ASP.NET Core 1.0. 1.1, and 2.0 allow an elevation of privilege vulnerability due to how ASP.NET web applications handle web requests, aka ""ASP.NET ..."
+CVE-2018-0956,IIS,2018-04-12,,no rule,,connection,A denial of service vulnerability exists in the HTTP 2.0 protocol stack (HTTP.sys) when HTTP.sys improperly parses specially crafted HTTP 2.0 ...
+CVE-2018-1283,Apache,2018-03-26,,no rule,,header,"In Apache httpd 2.4.0 to 2.4.29, when mod_session is configured to forward its session data to CGI applications (SessionEnv on, not the default), a ..."
+CVE-2018-1301,Apache,2018-03-26,,no rule,,header,"A specially crafted request could have crashed the Apache HTTP Server prior to version 2.4.30, due to an out of bound access after a size limit is ..."
+CVE-2018-1302,Apache,2018-03-26,,no rule,,connection,"When an HTTP/2 stream was destroyed after being handled, the Apache HTTP Server prior to version 2.4.30 could have written a NULL pointer potentially ..."
+CVE-2018-1303,Apache,2018-03-26,,no rule,,header,A specially crafted HTTP request header could have crashed the Apache HTTP Server prior to version 2.4.30 due to an out of bound read while preparing ...
+CVE-2018-1312,Apache,2018-03-26,,no rule,,header,"In Apache httpd 2.2.0 to 2.4.29, when generating an HTTP Digest authentication challenge, the nonce sent to prevent reply attacks was not correctly ..."
+CVE-2018-1333,Apache,2018-06-18,,no rule,,connection,DoS for HTTP/2 connections by crafted requests
+CVE-2018-8011,Apache,2018-07-18,,no rule,,undisclosed,"mod_md, DoS via Coredumps on specially crafted requests"
+CVE-2018-8171,ASP.NET,2018-07-11,,no rule,,undisclosed,"A Security Feature Bypass vulnerability exists in ASP.NET when the number of incorrect login attempts is not validated, aka ""ASP.NET Security Feature ..."
+CVE-2018-8226,IIS,2018-06-14,,no rule,,connection,A denial of service vulnerability exists in the HTTP 2.0 protocol stack (HTTP.sys) when HTTP.sys improperly parses specially crafted HTTP 2.0 ...
+CVE-2018-8231,IIS,2018-06-14,,no rule,,undisclosed,"A remote code execution vulnerability exists when HTTP Protocol Stack (Http.sys) improperly handles objects in memory, aka ""HTTP Protocol Stack ..."
+CVE-2018-8356,ASP.NET,2018-07-11,,no rule,,connection,"A security feature bypass vulnerability exists when Microsoft .NET Framework components do not correctly validate certificates, aka "".NET Framework ..."
+CVE-2018-8409,ASP.NET,2018-09-13,,no rule,,undisclosed,"A denial of service vulnerability exists when System.IO.Pipelines improperly handles requests, aka ""System.IO.Pipelines Denial of Service."" This ..."
+CVE-2018-11763,Apache,2018-09-25,,no rule,,connection,"In Apache HTTP Server 2.4.17 to 2.4.34, by sending continuous, large SETTINGS frames a client can occupy a connection, server thread and CPU time ..."
+CVE-2018-16843,nginx,2018-11-07,,no rule,,connection,nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive memory consumption
+CVE-2018-16844,nginx,2018-11-07,,no rule,,connection,nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive CPU usage
+CVE-2018-16845,nginx,2018-11-07,,no rule,,file,"nginx before versions 1.15.6, 1.14.1 has a vulnerability in the ngx_http_mp4_module, which might allow an attacker to cause infinite loop in a worker ..."
+CVE-2018-17189,Apache,2019-01-30,,no rule,,connection,"In Apache HTTP server versions 2.4.37 and prior, by sending request bodies in a slow loris way to plain resources, the h2 stream for that request ..."
+CVE-2018-17199,Apache,2019-01-30,,no rule,,header,"In Apache HTTP Server 2.4 release 2.4.37 and prior, mod_session checks the session expiry time before decoding the session"
+CVE-2019-0190,Apache,2019-01-30,,no rule,,connection,A bug exists in the way mod_ssl handled client renegotiations
+CVE-2019-0196,Apache,2019-06-11,,no rule,,connection,"A vulnerability was found in Apache HTTP Server 2.4.17 to 2.4.38. Using fuzzed network input, the http/2 request handling could be made to access ..."
+CVE-2019-0197,Apache,2019-06-11,,no rule,,connection,A vulnerability was found in Apache HTTP Server 2.4.34 to 2.4.38. When HTTP/2 was enabled for a http: host or H2Upgrade was enabled for h2 on a ...
+CVE-2019-0211,Apache,2019-04-08,yes,no rule,,local,"In Apache HTTP Server 2.4 releases 2.4.17 to 2.4.38, with MPM event, worker or prefork, code executing in less-privileged child processes or threads ..."
+CVE-2019-0215,Apache,2019-04-08,,no rule,,connection,"In Apache HTTP Server 2.4 releases 2.4.37 and 2.4.38, a bug in mod_ssl when using per-location client certificate verification with TLSv1.3 allowed a ..."
+CVE-2019-0217,Apache,2019-04-08,,no rule,,header,"In Apache HTTP Server 2.4 release 2.4.38 and prior, a race condition in mod_auth_digest when running in a threaded server could allow a user with ..."
+CVE-2019-0220,Apache,2019-06-11,,rule,cve_2019_0220,,A vulnerability was found in Apache HTTP Server 2.4.0 to 2.4.38. When the path component of a request URL contains multiple consecutive slashes ...
+CVE-2019-0548,ASP.NET,2019-01-08,,no rule,,undisclosed,"A denial of service vulnerability exists when ASP.NET Core improperly handles web requests, aka ""ASP.NET Core Denial of Service Vulnerability."" This ..."
+CVE-2019-0564,ASP.NET,2019-01-08,,no rule,,undisclosed,"A denial of service vulnerability exists when ASP.NET Core improperly handles web requests, aka ""ASP.NET Core Denial of Service Vulnerability."" This ..."
+CVE-2019-0815,ASP.NET,2019-04-09,,no rule,,undisclosed,"A denial of service vulnerability exists when ASP.NET Core improperly handles web requests, aka 'ASP.NET Core Denial of Service Vulnerability'."
+CVE-2019-0941,IIS,2019-06-12,,no rule,,undisclosed,Microsoft IIS Server Denial of Service Vulnerability
+CVE-2019-0982,ASP.NET,2019-05-16,,no rule,,undisclosed,"A denial of service vulnerability exists when ASP.NET Core improperly handles web requests, aka 'ASP.NET Core Denial of Service Vulnerability'."
+CVE-2019-1075,ASP.NET,2019-07-15,,no rule,,undisclosed,"A spoofing vulnerability exists in ASP.NET Core that could lead to an open redirect, aka 'ASP.NET Core Spoofing Vulnerability'."
+CVE-2019-1302,ASP.NET,2019-09-11,,no rule,,undisclosed,"An elevation of privilege vulnerability exists when a ASP.NET Core web application, created using vulnerable project templates, fails to properly ..."
+CVE-2019-1365,IIS,2019-10-10,,no rule,,undisclosed,An elevation of privilege vulnerability exists when Microsoft IIS Server fails to check the length of a buffer prior to copying memory to it.An ...
+CVE-2019-9511,nginx,2019-08-13,,no rule,,connection,"Some HTTP/2 implementations are vulnerable to window size manipulation and stream prioritization manipulation, potentially leading to a denial of ..."
+CVE-2019-9513,nginx,2019-08-13,,no rule,,connection,"Some HTTP/2 implementations are vulnerable to resource loops, potentially leading to a denial of service"
+CVE-2019-9516,nginx,2019-08-13,,no rule,,connection,"Some HTTP/2 implementations are vulnerable to a header leak, potentially leading to a denial of service"
+CVE-2019-9517,Apache,2019-08-13,,no rule,,connection,"Some HTTP/2 implementations are vulnerable to unconstrained interal data buffering, potentially leading to a denial of service"
+CVE-2019-10081,Apache,2019-08-15,,no rule,,connection,"HTTP/2 (2.4.20 through 2.4.39) very early pushes, for example configured with ""H2PushResource"", could lead to an overwrite of memory in the pushing ..."
+CVE-2019-10082,Apache,2019-09-26,,no rule,,connection,"In Apache HTTP Server 2.4.18-2.4.39, using fuzzed network input, the http/2 session handling could be made to read memory after being freed, during ..."
+CVE-2019-10092,Apache,2019-09-26,,rule,cve_2019_10092,,"In Apache HTTP Server 2.4.0-2.4.39, a limited cross-site scripting issue was reported affecting the mod_proxy error page"
+CVE-2019-10097,Apache,2019-09-26,,no rule,,connection,"In Apache HTTP Server 2.4.32-2.4.39, when mod_remoteip was configured to use a trusted intermediary proxy server using the ""PROXY"" protocol, a ..."
+CVE-2019-10098,Apache,2019-09-25,,rule,cve_2019_10098,,"In Apache HTTP server 2.4.0 to 2.4.39, Redirects configured with mod_rewrite that were intended to be self-referential might be fooled by encoded ..."
+CVE-2019-11043,PHP,2019-10-28,yes,rule,cve_2019_11043,,Underflow in PHP-FPM can lead to RCE
+CVE-2019-17567,Apache,2021-06-10,,no rule,,header,mod_proxy_wstunnel tunneling of non Upgraded connections
+CVE-2019-20372,nginx,2020-01-09,,no rule,,body,"NGINX before 1.17.7, with certain error_page configurations, allows HTTP request smuggling, as demonstrated by the ability of an attacker to read ..."
+CVE-2020-0602,ASP.NET,2020-01-14,,no rule,,undisclosed,"A denial of service vulnerability exists when ASP.NET Core improperly handles web requests, aka 'ASP.NET Core Denial of Service Vulnerability'."
+CVE-2020-0603,ASP.NET,2020-01-14,,no rule,,undisclosed,A remote code execution vulnerability exists in ASP.NET Core software when the software fails to handle objects in memory.An attacker who ...
+CVE-2020-0645,IIS,2020-03-12,,no rule,,header,"A tampering vulnerability exists when Microsoft IIS Server improperly handles malformed request headers, aka 'Microsoft IIS Server Tampering ..."
+CVE-2020-1045,ASP.NET,2020-09-11,,no rule,,header,Microsoft ASP.NET Core Security Feature Bypass Vulnerability
+CVE-2020-1112,IIS,2020-05-21,,no rule,,body,Windows Background Intelligent Transfer Service Elevation of Privilege Vulnerability
+CVE-2020-1161,ASP.NET,2020-05-21,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2020-1255,IIS,2020-06-09,,no rule,,body,An elevation of privilege vulnerability exists when the Windows Background Intelligent Transfer Service (BITS) IIS module improperly handles uploaded ...
+CVE-2020-1476,IIS,2020-08-17,,no rule,,undisclosed,ASP.NET and .NET Elevation of Privilege Vulnerability
+CVE-2020-1597,ASP.NET,2020-08-17,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2020-1927,Apache,2020-04-01,,rule,cve_2019_10098,,"In Apache HTTP Server 2.4.0 to 2.4.41, redirects configured with mod_rewrite that were intended to be self-referential might be fooled by encoded ..."
+CVE-2020-1934,Apache,2020-04-01,,no rule,,upstream,"In Apache HTTP Server 2.4.0 to 2.4.41, mod_proxy_ftp may use uninitialized memory when proxying to a malicious FTP server."
+CVE-2020-9490,Apache,2020-08-07,,no rule,,header,Apache HTTP Server versions 2.4.20 to 2.4.43. A specially crafted value for the 'Cache-Digest' header in a HTTP/2 request would result in a crash ...
+CVE-2020-11984,Apache,2020-08-07,,no rule,,undisclosed,Apache HTTP server 2.4.32 to 2.4.44 mod_proxy_uwsgi info disclosure and possible RCE
+CVE-2020-11985,Apache,2020-08-07,,no rule,,header,IP address spoofing when proxying using mod_remoteip and mod_rewrite For configurations using proxying with mod_remoteip and certain mod_rewrite ...
+CVE-2020-11993,Apache,2020-08-07,,no rule,,connection,"Apache HTTP Server versions 2.4.20 to 2.4.43 When trace/debug was enabled for the HTTP/2 module and on certain traffic edge patterns, logging ..."
+CVE-2020-13938,Apache,2021-06-10,,no rule,,local,Improper Handling of Insufficient Privileges
+CVE-2020-13950,Apache,2021-06-10,,no rule,,header,mod_proxy_http NULL pointer dereference
+CVE-2020-35452,Apache,2021-06-10,,no rule,,header,mod_auth_digest possible stack overflow by one nul byte
+CVE-2021-20325,Apache,2022-02-18,,rule,cve_2021_40438,,"Missing fixes for CVE-2021-40438 and CVE-2021-26691 in the versions of httpd, as shipped in Red Hat Enterprise Linux 8.5.0, causes a security ..."
+CVE-2021-23017,nginx,2021-06-01,,no rule,,upstream,"A security issue in nginx resolver was identified, which might allow an attacker who is able to forge UDP packets from the DNS server to cause 1-byte ..."
+CVE-2021-26442,IIS,2021-10-13,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2021-26690,Apache,2021-06-10,,no rule,,header,mod_session NULL pointer dereference
+CVE-2021-26691,Apache,2021-06-10,,no rule,,upstream,Apache HTTP Server mod_session response handling heap overflow
+CVE-2021-30641,Apache,2021-06-10,,rule,cve_2019_0220,,Unexpected URL matching with 'MergeSlashes OFF'
+CVE-2021-31166,IIS,2021-05-11,yes,no rule,,header,HTTP Protocol Stack Remote Code Execution Vulnerability
+CVE-2021-31618,Apache,2021-06-15,,no rule,,connection,NULL pointer dereference on specially crafted HTTP/2 request
+CVE-2021-31957,ASP.NET,2021-06-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2021-33193,Apache,2021-08-16,,no rule,,connection,Request splitting via HTTP/2 method injection and mod_proxy
+CVE-2021-34798,Apache,2021-09-16,,no rule,,undisclosed,NULL pointer dereference in httpd core
+CVE-2021-36160,Apache,2021-09-16,,no rule,,undisclosed,mod_proxy_uwsgi out of bound read
+CVE-2021-39275,Apache,2021-09-16,,no rule,,undisclosed,ap_escape_quotes buffer overflow
+CVE-2021-40438,Apache,2021-09-16,yes,rule,cve_2021_40438,,mod_proxy SSRF
+CVE-2021-41524,Apache,2021-10-05,,no rule,,connection,null pointer dereference in h2 fuzzing
+CVE-2021-41773,Apache,2021-10-05,yes,rule,cve_2021_41773,,Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49
+CVE-2021-42013,Apache,2021-10-07,yes,rule,cve_2021_42013,,Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)
+CVE-2021-44224,Apache,2021-12-20,,no rule,,undisclosed,Possible NULL dereference or SSRF in forward proxy configurations in Apache HTTP Server 2.4.51 and earlier
+CVE-2021-44790,Apache,2021-12-20,,no rule,,body,Possible buffer overflow when parsing multipart content in mod_lua of Apache HTTP Server 2.4.51 and earlier
+CVE-2022-21907,IIS,2022-01-11,,no rule,,header,HTTP Protocol Stack Remote Code Execution Vulnerability
+CVE-2022-22025,IIS,2022-07-12,,no rule,,undisclosed,Windows Internet Information Services Cachuri Module Denial of Service Vulnerability
+CVE-2022-22040,IIS,2022-07-12,,no rule,,undisclosed,Internet Information Services Dynamic Compression Module Denial of Service Vulnerability
+CVE-2022-22719,Apache,2022-03-14,,no rule,,body,mod_lua Use of uninitialized value of in r:parsebody
+CVE-2022-22720,Apache,2022-03-14,,no rule,,body,HTTP request smuggling vulnerability in Apache HTTP Server 2.4.52 and earlier
+CVE-2022-22721,Apache,2022-03-14,,no rule,,body,core: Possible buffer overflow with very large or unlimited LimitXMLRequestBody
+CVE-2022-23943,Apache,2022-03-14,,no rule,,body,mod_sed: Read/write beyond bounds
+CVE-2022-26377,Apache,2022-06-08,,no rule,,header,mod_proxy_ajp: Possible request smuggling
+CVE-2022-28330,Apache,2022-06-08,,no rule,,undisclosed,read beyond bounds in mod_isapi
+CVE-2022-28614,Apache,2022-06-08,,no rule,,setup,read beyond bounds via ap_rwrite()
+CVE-2022-28615,Apache,2022-06-08,,no rule,,setup,Read beyond bounds in ap_strcmp_match()
+CVE-2022-29404,Apache,2022-06-08,,no rule,,body,Denial of service in mod_lua r:parsebody
+CVE-2022-30209,IIS,2022-07-12,,no rule,,undisclosed,Windows IIS Server Elevation of Privilege Vulnerability
+CVE-2022-30522,Apache,2022-06-08,,no rule,,body,mod_sed denial of service
+CVE-2022-30556,Apache,2022-06-08,,no rule,,body,Information Disclosure in mod_lua with websockets
+CVE-2022-31813,Apache,2022-06-08,,no rule,,header,mod_proxy X-Forwarded-For dropped by hop-by-hop mechanism
+CVE-2022-35748,IIS,2023-05-31,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2022-36760,Apache,2023-01-17,,no rule,,header,Apache HTTP Server: mod_proxy_ajp Possible request smuggling
+CVE-2022-37436,Apache,2023-01-17,,no rule,,upstream,Apache HTTP Server: mod_proxy prior to 2.4.55 allows a backend to trigger HTTP response splitting
+CVE-2022-41057,IIS,2022-11-09,,no rule,,undisclosed,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2022-41741,nginx,2022-10-19,,no rule,,file,NGINX ngx_http_mp4_module vulnerability CVE-2022-41741
+CVE-2022-41742,nginx,2022-10-19,,no rule,,file,NGINX ngx_http_mp4_module vulnerability CVE-2022-41742
+CVE-2022-41743,nginx,2022-10-19,,no rule,,file,NGINX ngx_http_hls_module vulnerability CVE-2022-41743
+CVE-2023-21687,IIS,2023-02-14,,no rule,,undisclosed,HTTP.sys Information Disclosure Vulnerability
+CVE-2023-23392,IIS,2023-03-14,,no rule,,undisclosed,HTTP Protocol Stack Remote Code Execution Vulnerability
+CVE-2023-23410,IIS,2023-03-14,,no rule,,undisclosed,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2023-25690,Apache,2023-03-07,,rule,cve_2023_25690,,Apache HTTP Server: HTTP request splitting with mod_rewrite and mod_proxy
+CVE-2023-27522,Apache,2023-03-07,,no rule,,upstream,Apache HTTP Server: mod_proxy_uwsgi HTTP response splitting
+CVE-2023-31122,Apache,2023-10-23,,no rule,,local,Apache HTTP Server: mod_macro buffer over-read
+CVE-2023-32084,IIS,2023-07-11,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2023-35298,IIS,2023-07-11,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2023-36038,ASP.NET,2023-11-14,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2023-36434,IIS,2023-10-10,,no rule,,undisclosed,Windows IIS Server Elevation of Privilege Vulnerability
+CVE-2023-36558,ASP.NET,2023-11-14,,no rule,,undisclosed,ASP.NET Core Security Feature Bypass Vulnerability
+CVE-2023-36560,ASP.NET,2023-11-14,,rule,cve_2023_36899,,ASP.NET Security Feature Bypass Vulnerability
+CVE-2023-36899,ASP.NET,2023-08-08,,rule,cve_2023_36899,,ASP.NET Elevation of Privilege Vulnerability
+CVE-2023-38709,Apache,2024-04-04,,no rule,,upstream,Apache HTTP Server: HTTP response splitting
+CVE-2023-43622,Apache,2023-10-23,,no rule,,connection,Apache HTTP Server: DoS in HTTP/2 with initial windows size 0
+CVE-2023-44487,"nginx, IIS, ASP.NET",2023-10-10,yes,no rule,,connection,"The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as ..."
+CVE-2023-45802,Apache,2023-10-23,,no rule,,connection,Apache HTTP Server: HTTP/2 stream memory not reclaimed right away on RST
+CVE-2024-4577,PHP,2024-06-09,yes,rule,cve_2024_4577,,Argument Injection in PHP-CGI
+CVE-2024-7347,nginx,2024-08-14,,no rule,,file,NGINX MP4 module vulnerability
+CVE-2024-24795,Apache,2024-04-04,,no rule,,upstream,Apache HTTP Server: HTTP Response Splitting in multiple modules
+CVE-2024-24989,nginx,2024-02-14,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-24990,nginx,2024-02-14,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-26219,IIS,2024-04-09,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2024-27316,Apache,2024-04-04,,no rule,,connection,Apache HTTP Server: HTTP/2 DoS by memory exhaustion on endless continuation frames
+CVE-2024-31079,nginx,2024-05-29,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-32760,nginx,2024-05-29,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-34161,nginx,2024-05-29,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-35200,nginx,2024-05-29,,no rule,,connection,NGINX HTTP/3 QUIC vulnerability
+CVE-2024-36387,Apache,2024-07-01,,no rule,,connection,Apache HTTP Server: DoS by Null pointer in websocket over HTTP/2
+CVE-2024-38472,Apache,2024-07-01,,rule,cve_2024_38472,,Apache HTTP Server on WIndows UNC SSRF
+CVE-2024-38473,Apache,2024-07-01,,rule,cve_2024_38473,,Apache HTTP Server proxy encoding problem
+CVE-2024-38474,Apache,2024-07-01,yes,rule,cve_2024_38474,,Apache HTTP Server weakness with encoded question marks in backreferences
+CVE-2024-38475,Apache,2024-07-01,yes,rule,cve_2024_38475,,Apache HTTP Server weakness in mod_rewrite when first segment of substitution matches filesystem path.
+CVE-2024-38476,Apache,2024-07-01,,no rule,,upstream,Apache HTTP Server may use exploitable/malicious backend application output to run local handlers via internal redirect
+CVE-2024-38477,Apache,2024-07-01,,no rule,,undisclosed,Apache HTTP Server: Crash resulting in Denial of Service in mod_proxy via a malicious request
+CVE-2024-39573,Apache,2024-07-01,,rule,cve_2021_40438,,Apache HTTP Server: mod_rewrite proxy handler substitution
+CVE-2024-39792,nginx,2024-08-14,,no rule,,not_http,NGINX Plus MQTT vulnerability
+CVE-2024-39884,Apache,2024-07-04,,no rule,,ordinary,Apache HTTP Server: source code disclosure with handlers configured via AddType
+CVE-2024-40725,Apache,2024-07-18,,no rule,,ordinary,Apache HTTP Server: source code disclosure with handlers configured via AddType
+CVE-2024-40898,Apache,2024-07-18,,rule,cve_2024_38472,,Apache HTTP Server: SSRF with mod_rewrite in server/vhost context on Windows
+CVE-2024-42516,Apache,2025-07-10,,no rule,,upstream,Apache HTTP Server: HTTP response splitting
+CVE-2024-43204,Apache,2025-07-10,,no rule,,setup,Apache HTTP Server: SSRF with mod_headers setting Content-Type header
+CVE-2024-43394,Apache,2025-07-10,,rule,cve_2024_38472,,Apache HTTP Server: SSRF on Windows due to UNC paths
+CVE-2024-47252,Apache,2025-07-10,,no rule,,connection,Apache HTTP Server: mod_ssl error log variable escaping
+CVE-2025-23048,Apache,2025-07-10,,no rule,,connection,Apache HTTP Server: mod_ssl access control bypass with session resumption
+CVE-2025-23419,nginx,2025-02-05,,no rule,,connection,TLS Session Resumption Vulnerability
+CVE-2025-27473,IIS,2025-04-08,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2025-49630,Apache,2025-07-10,,no rule,,connection,Apache HTTP Server: mod_proxy_http2 denial of service
+CVE-2025-49812,Apache,2025-07-10,,no rule,,connection,Apache HTTP Server: mod_ssl TLS upgrade attack
+CVE-2025-53020,Apache,2025-07-10,,no rule,,connection,Apache HTTP Server: HTTP/2 DoS by Memory Increase
+CVE-2025-53805,IIS,2025-09-09,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2025-53859,nginx,2025-08-13,,no rule,,not_http,NGINX ngx_mail_smtp_module vulnerability
+CVE-2025-54090,Apache,2025-07-23,,no rule,,ordinary,Apache HTTP Server: 'RewriteCond expr' always evaluates to true in 2.4.64
+CVE-2025-55315,ASP.NET,2025-10-14,,no rule,,body,ASP.NET Security Feature Bypass Vulnerability
+CVE-2025-55753,Apache,2025-12-05,,no rule,,upstream,"Apache HTTP Server: mod_md (ACME), unintended retry intervals"
+CVE-2025-58098,Apache,2025-12-05,,rule,cve_2025_58098,,Apache HTTP Server: Server Side Includes adds query string to #exec cmd=...
+CVE-2025-59282,IIS,2025-10-14,,no rule,,local,Internet Information Services (IIS) Inbox COM Objects (Global Memory) Remote Code Execution Vulnerability
+CVE-2025-59775,Apache,2025-12-05,,rule,cve_2024_38472,,Apache HTTP Server: NTLM Leakage on Windows through UNC SSRF
+CVE-2025-65082,Apache,2025-12-05,,no rule,,local,Apache HTTP Server: CGI environment variable override
+CVE-2025-66200,Apache,2025-12-05,,no rule,,local,Apache HTTP Server: mod_userdir+suexec bypass via AllowOverride FileInfo
+CVE-2026-1642,nginx,2026-02-04,,no rule,,upstream,NGINX vulnerability
+CVE-2026-9256,nginx,2026-05-22,,no rule,,setup,NGINX ngx_http_rewrite_module vulnerability
+CVE-2026-15176,nginx,2026-10-14,,no rule,,setup,NGINX ngx_http_core_module vulnerability
+CVE-2026-20929,IIS,2026-01-13,,no rule,,undisclosed,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-21232,IIS,2026-02-10,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-21240,IIS,2026-02-10,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-21250,IIS,2026-02-10,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-23918,Apache,2026-05-04,,no rule,,connection,Apache HTTP Server: http2: double free and possible RCE on early reset
+CVE-2026-24072,Apache,2026-05-04,,no rule,,local,Apache HTTP Server: mod_rewrite elevation of privileges via ap_expr
+CVE-2026-26130,ASP.NET,2026-03-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-27651,nginx,2026-03-24,,no rule,,not_http,NGINX ngx_mail_auth_http_module vulnerability
+CVE-2026-27654,nginx,2026-03-24,,rule,cve_2026_27654,,NGINX ngx_http_dav_module vulnerability
+CVE-2026-27784,nginx,2026-03-24,,no rule,,file,NGINX ngx_http_mp4_module vulnerability
+CVE-2026-28753,nginx,2026-03-24,,no rule,,not_http,NGINX ngx_mail_proxy_module vulnerability
+CVE-2026-28755,nginx,2026-03-24,,no rule,,not_http,NGINX ngx_stream_ssl_module vulnerability
+CVE-2026-28780,Apache,2026-05-05,,no rule,,upstream,Apache HTTP Server: buffer overflow in mod_proxy_ajp via ajp_msg_check_header()
+CVE-2026-29167,Apache,2026-06-08,,no rule,,setup,Apache HTTP Server: mod_ldap per-dir use-after-free
+CVE-2026-29168,Apache,2026-05-05,,no rule,,upstream,Apache HTTP Server: mod_md unrestricted OCSP response
+CVE-2026-29169,Apache,2026-05-04,,no rule,,undisclosed,Apache HTTP Server: mod_dav_lock indirect lock crash
+CVE-2026-29170,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: mod_proxy_ftp XSS
+CVE-2026-32647,nginx,2026-03-24,,no rule,,file,NGINX ngx_http_mp4_module vulnerability
+CVE-2026-33006,Apache,2026-05-04,,no rule,,header,Apache HTTP Server: mod_auth_digest timing attack
+CVE-2026-33007,Apache,2026-05-04,,no rule,,header,Apache HTTP Server: mod_authn_socache crash
+CVE-2026-33096,IIS,2026-04-14,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2026-33523,Apache,2026-05-04,,no rule,,upstream,Apache HTTP Server: multiple modules: HTTP response splitting forwarding malicious status line
+CVE-2026-33857,Apache,2026-05-04,,no rule,,upstream,Apache HTTP Server: Off-by-one OOB reads in AJP getter functions
+CVE-2026-34032,Apache,2026-05-04,,no rule,,upstream,Apache HTTP Server: mod_proxy_ajp: Heap Buffer Over-Read Due to Missing Null-Termination Check (ajp_msg_get_string)
+CVE-2026-34059,Apache,2026-05-04,,no rule,,upstream,Apache HTTP Server: mod_proxy_ajp: Heap Over-Read and memory disclosure in ajp_parse_data()
+CVE-2026-34355,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: mod_proxy_html buffer overflow
+CVE-2026-34356,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: ProxyPassReverseCookieMap buffer overflow
+CVE-2026-40372,ASP.NET,2026-04-21,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-40460,nginx,2026-05-13,,no rule,,connection,NGINX ngx_quic_module vulnerability
+CVE-2026-40701,nginx,2026-05-13,,no rule,,connection,NGINX ngx_http_ssl_module vulnerability
+CVE-2026-42055,nginx,2026-06-17,,no rule,,header,NGINX ngx_http_proxy_v2_module and ngx_http_grpc_module vulnerability
+CVE-2026-42356,Apache,2026-10-01,,no rule,,file,Apache HTTP Server: limited RCE for some internal redirects to non-CGI files in CGI directories
+CVE-2026-42528,Apache,2026-10-01,,no rule,,body,Apache HTTP Server: mod_dav shared lock overflow
+CVE-2026-42530,nginx,2026-06-17,,no rule,,connection,NGINX Open-Source ngx_http_v3_module vulnerability
+CVE-2026-42533,nginx,2026-07-15,,no rule,,setup,NGINX Map directive and Regex matching vulnerability
+CVE-2026-42535,Apache,2026-06-08,,rule,cve_2026_58415,,Apache HTTP Server: mod_dav_fs protected directory access
+CVE-2026-42536,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: mod_xml2enc heap overflow
+CVE-2026-42899,ASP.NET,2026-05-12,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-42926,nginx,2026-05-13,,no rule,,body,NGINX ngx_http_proxy_v2_module vulnerability
+CVE-2026-42934,nginx,2026-05-13,,no rule,,file,NGINX ngx_http_charset_module vulnerability
+CVE-2026-42945,nginx,2026-05-13,,rule,cve_2026_42945,,NGINX ngx_http_rewrite_module vulnerability
+CVE-2026-42946,nginx,2026-05-13,,no rule,,upstream,NGINX ngx_http_scgi_module and ngx_http_uwsgi_module vulnerability
+CVE-2026-43951,Apache,2026-06-08,,no rule,,setup,Apache HTTP Server: OOB Read in `merge_response_headers` can cause crash
+CVE-2026-44119,Apache,2026-06-08,,no rule,,local,Apache HTTP Server: escalation of privilege through expressions in .htaccess in multiple modules
+CVE-2026-44185,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: Stack Buffer Over-Read in mod_ssl OCSP `send_request`
+CVE-2026-44186,Apache,2026-06-08,,no rule,,upstream,Apache HTTP Server: Loop in `proxy_ftp_handler` in mod_proxy_ftp
+CVE-2026-44631,Apache,2026-06-08,,no rule,,local,Apache HTTP Server: Heap Underflow in `ap_regname` via Signed Char Overflow
+CVE-2026-45591,ASP.NET,2026-06-09,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-45646,ASP.NET,2026-07-14,,no rule,,undisclosed,OData for ASP.NET and ASP.NET Core Denial of Service Vulnerability
+CVE-2026-46729,Apache,2026-10-01,,no rule,,not_http,Apache HTTP Server: mod_heartmonitor denial of service
+CVE-2026-47291,IIS,2026-06-09,,no rule,,undisclosed,HTTP.sys Remote Code Execution Vulnerability
+CVE-2026-47300,ASP.NET,2026-07-14,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-47303,ASP.NET,2026-07-14,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-47360,Apache,2026-10-01,,no rule,,ordinary,Apache HTTP Server: mod_session: Session cookie not removed during internal redirect
+CVE-2026-48005,Apache,2026-10-01,,no rule,,header,Apache HTTP Server: mod_auth_digest reauthentication attack
+CVE-2026-48142,nginx,2026-06-17,,no rule,,file,NGINX ngx_http_charset_module vulnerability
+CVE-2026-48913,Apache,2026-06-08,,no rule,,connection,Apache HTTP Server: mod_http2 memory corruption when file handles exhausted
+CVE-2026-49160,IIS,2026-06-09,,no rule,,connection,HTTP.sys Denial of Service Vulnerability
+CVE-2026-49787,IIS,2026-07-14,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2026-49975,Apache,2026-06-08,,no rule,,connection,Apache HTTP Server: mod_http2 denial of service
+CVE-2026-50420,IIS,2026-07-14,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-50506,ASP.NET,2026-07-14,,no rule,,undisclosed,OData for ASP.NET and ASP.NET Core Denial of Service Vulnerability
+CVE-2026-56153,Apache,2026-10-01,,no rule,,file,Apache HTTP Server: mod_charset_lite: Heap overflow in finish_partial_char
+CVE-2026-56154,Apache,2026-10-01,,no rule,,setup,Apache HTTP Server: mod_rewrite use-after-free via %{LA-U:HTTP:...}
+CVE-2026-56170,ASP.NET,2026-07-14,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-56434,nginx,2026-07-15,,no rule,,upstream,NGINX ngx_http_ssi_module vulnerability
+CVE-2026-56449,Apache,2026-10-01,,no rule,,upstream,Apache HTTP Server: mod_proxy_html: crash in dump_content
+CVE-2026-57099,ASP.NET,2026-09-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-57941,Apache,2026-10-01,,no rule,,connection,Apache HTTP Server: mod_http2 use-after-free / wild write via shared session->bbtmp re-entrancy
+CVE-2026-58415,Apache,2026-10-01,,rule,cve_2026_58415,,Apache HTTP Server: mod_dav_fs property database read access
+CVE-2026-58577,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 Use-After-Free in nghttp2 user_data
+CVE-2026-59685,Apache,2026-10-01,,rule,cve_2026_59685,,Apache HTTP Server: Out-of-Bounds Write in ap_directory_walk() Canonical-Name Rewrite on CASE_BLIND_FILESYSTEM
+CVE-2026-59797,Apache,2026-10-01,,no rule,,local,Apache HTTP Server: mod_ssl SSLRequire allows .htaccess ap_expr file-function
+CVE-2026-60005,nginx,2026-07-15,,no rule,,setup,NGINX ngx_http_slice_module vulnerability
+CVE-2026-60065,nginx,2026-07-15,,no rule,,not_http,NGINX Plus ngx_stream_mqtt_filter_module vulnerability
+CVE-2026-61937,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-62735,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-62739,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-62741,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-62750,IIS,2026-08-11,,no rule,,undisclosed,Windows HTTP Protocol Stack Tampering Vulnerability
+CVE-2026-62753,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-62811,IIS,2026-08-11,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-63045,Apache,2026-10-01,,no rule,,upstream,Apache HTTP Server: mod_proxy_ftp PASV address handling
+CVE-2026-63292,Apache,2026-10-01,,no rule,,header,Apache HTTP Server: mod_vhost_alias stack overflow
+CVE-2026-63686,Apache,2026-10-01,,no rule,,upstream,Apache HTTP Server: mod_xml2enc crash on charset conversion failure
+CVE-2026-63718,Apache,2026-10-01,,no rule,,upstream,Apache HTTP Server: mod_proxy_uwsgi Transfer-Encoding response smuggling
+CVE-2026-69304,ASP.NET,2026-09-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-69597,IIS,2026-09-08,,no rule,,undisclosed,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-70024,IIS,2026-10-13,,no rule,,undisclosed,Windows Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-70159,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-70175,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-70179,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-70181,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-70183,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-70186,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-70188,ASP.NET,2026-10-13,,no rule,,body,ASP.NET Core Security Feature Bypass Vulnerability
+CVE-2026-70196,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-70208,IIS,2026-10-13,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-70247,IIS,2026-10-13,,no rule,,local,HTTP.sys Remote Code Execution Vulnerability
+CVE-2026-73636,Apache,2026-10-01,,no rule,,header,Apache HTTP Server: mod_auth_digest one-time-nonce replay attack
+CVE-2026-73637,Apache,2026-10-01,,no rule,,header,Apache HTTP Server: mod_auth_digest DoS attack
+CVE-2026-78459,IIS,2026-10-13,,no rule,,local,Microsoft Internet Information Services Elevation of Privilege Vulnerability
+CVE-2026-79768,Apache,2026-10-01,,rule,cve_2026_79768,,Apache HTTP Server: mod_userdir information disclosure
+CVE-2026-83705,IIS,2026-10-13,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-83714,IIS,2026-10-13,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-88092,ASP.NET,2026-10-13,,no rule,,body,ASP.NET Core Tampering Vulnerability
+CVE-2026-90439,nginx,2026-09-15,,no rule,,connection,NGINX ngx_http_v3_module vulnerability
+CVE-2026-93479,nginx,2026-10-14,,no rule,,setup,NGINX map directive and regex matching vulnerability
+CVE-2026-93546,Apache,2026-10-01,,no rule,,body,Apache HTTP Server: mod_dav_fs namespace overflow
+CVE-2026-95101,nginx,2026-10-14,,no rule,,connection,NGINX ngx_http_v3_module vulnerability
+CVE-2026-95923,IIS,2026-11-10,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-96230,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Remote Code Execution Vulnerability
+CVE-2026-96233,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-96236,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-97205,nginx,2026-10-14,,no rule,,file,NGINX ngx_http_core_module vulnerability
+CVE-2026-97629,nginx,2026-10-14,,no rule,,connection,NGINX ngx_http_ssl_module vulnerability
+CVE-2026-97830,IIS,2026-10-13,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-102870,ASP.NET,2026-10-13,,no rule,,undisclosed,ASP.NET Core Remote Code Execution Vulnerability
+CVE-2026-105519,IIS,2026-12-10,yes,rule,cve_2026_105519,,Microsoft Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-106023,Apache,2026-11-11,,no rule,,undisclosed,Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash
+CVE-2026-106165,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass
+CVE-2026-109163,Apache,2026-11-11,,no rule,,header,Apache HTTP Server: mod_vhost_alias 1 byte stack buffer overwrite (after CVE-2026-63292)
+CVE-2026-109468,ASP.NET,2026-10-15,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-109476,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Information Disclosure Vulnerability
+CVE-2026-109478,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-109481,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-113425,nginx,2026-11-18,,no rule,,not_http,NGINX ngx_mail_proxy_module vulnerability
+CVE-2026-114146,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-114147,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-114148,ASP.NET,2026-10-29,,no rule,,local,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-114149,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-114150,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Information Disclosure Vulnerability
+CVE-2026-114154,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-114156,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Security Feature Bypass Vulnerability
+CVE-2026-114157,ASP.NET,2026-11-10,,no rule,,local,ASP.NET Core Security Feature Bypass Vulnerability
+CVE-2026-118741,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-118748,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-118749,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-118750,ASP.NET,2026-11-10,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-118899,nginx,2026-11-18,,no rule,,connection,NGINX TLSv1.3 vulnerability
+CVE-2026-119618,Apache,2026-11-11,,no rule,,connection,Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers
+CVE-2026-119909,IIS,2026-11-10,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-119936,IIS,2026-11-10,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-119942,IIS,2026-11-10,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-119946,IIS,2026-11-10,,no rule,,undisclosed,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-119961,IIS,2026-11-10,,no rule,,undisclosed,Windows Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-119992,IIS,2026-11-10,,no rule,,local,Windows HTTP.sys Elevation of Privilege Vulnerability
+CVE-2026-120967,nginx,2026-11-18,,no rule,,not_http,NGINX ngx_stream_ssl_module vulnerability
+CVE-2026-120993,nginx,2026-11-18,,no rule,,not_http,NGINX ngx_stream_ssl_module vulnerability
+CVE-2026-121810,nginx,2026-11-18,,no rule,,connection,NGINX ngx_http_v3_module vulnerability
+CVE-2026-121991,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient
+CVE-2026-122507,IIS,2026-12-08,,no rule,,undisclosed,HTTP.sys Denial of Service Vulnerability
+CVE-2026-122658,IIS,2026-12-08,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-122825,IIS,2026-12-08,,no rule,,undisclosed,Windows HTTP Protocol Stack Denial of Service Vulnerability
+CVE-2026-122904,IIS,2026-12-08,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-123007,nginx,2026-11-18,,no rule,,connection,NGINX ngx_http_v2_module vulnerability
+CVE-2026-123633,nginx,2026-11-18,,no rule,,connection,NGINX ngx_http_v2_module vulnerability
+CVE-2026-123634,nginx,2026-11-18,,no rule,,setup,NGINX resolver vulnerability
+CVE-2026-123640,nginx,2026-11-18,,no rule,,not_http,NGINX ngx_stream_ssl_preread_module vulnerability
+CVE-2026-124161,IIS,2026-12-08,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-124162,IIS,2026-12-08,,no rule,,body,Windows HTTP Protocol Stack Tampering Vulnerability
+CVE-2026-125283,nginx,2026-11-18,,no rule,,setup,NGINX try_files vulnerability
+CVE-2026-125537,IIS,2026-12-08,,no rule,,local,HTTP.sys Information Disclosure Vulnerability
+CVE-2026-127973,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-128002,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-128008,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-128142,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-128170,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Remote Code Execution Vulnerability
+CVE-2026-128174,IIS,2026-12-08,,no rule,,local,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-128183,IIS,2026-12-08,,no rule,,undisclosed,Windows IIS Tampering Vulnerability
+CVE-2026-128254,IIS,2026-12-08,,no rule,,undisclosed,Microsoft Internet Information Services Elevation of Privilege Vulnerability
+CVE-2026-128288,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Denial of Service Vulnerability
+CVE-2026-128881,Apache,2026-12-10,,no rule,,header,Apache HTTP Server: mod_authn_socache race conditions
+CVE-2026-130807,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2
+CVE-2026-130902,Apache,2026-12-10,,no rule,,local,Apache HTTP Server: htcacheclean escalation of privileges
+CVE-2026-132779,nginx,2026-11-23,,no rule,,connection,NGINX ngx_http_write_filter_module module vulnerability
+CVE-2026-133288,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133289,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133290,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-133291,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133292,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133295,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133296,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133297,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Information Disclosure Vulnerability
+CVE-2026-133298,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133299,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-133302,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-135118,Apache,2026-12-10,,no rule,,setup,"Apache HTTP Server: mod_authnz_ldap incorrect authorization with ""AuthLDAPCompareDNOnServer ON"" and ""Require ldap-dn"""
+CVE-2026-136280,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: event MPM defer_linger_chain UAF
+CVE-2026-136568,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-136572,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-136580,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-136581,ASP.NET,2026-12-08,,no rule,,undisclosed,ASP.NET Core Denial of Service Vulnerability
+CVE-2026-137663,nginx,2026-12-09,,no rule,,body,NGINX ngx_http_core_module vulnerability
+CVE-2026-137827,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 RCE via host name lookups
+CVE-2026-137884,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 mmap() use-after-free
+CVE-2026-138782,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 method pseudo-header NULL pointer dereference
+CVE-2026-138785,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 race condition in allocator
+CVE-2026-140065,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_ssl per-directory SSLVerifyDepth bypass
+CVE-2026-141128,nginx,2026-12-09,,no rule,,connection,NGINX ngx_http_core_module vulnerability
+CVE-2026-141132,nginx,2026-12-09,,no rule,,header,NGINX ngx_http_core_module vulnerability
+CVE-2026-141133,nginx,2026-12-09,,rule,cve_2026_141133,,NGINX ngx_http_core_module vulnerability
+CVE-2026-141135,nginx,2026-12-09,,no rule,,connection,NGINX ngx_http_core_module vulnerability
+CVE-2026-141138,nginx,2026-12-09,,no rule,,file,NGINX ngx_http_mp4_module vulnerability
+CVE-2026-141404,Apache,2026-12-10,,no rule,,connection,Apache HTTP Server: mod_http2 assertion in stream setup
+CVE-2026-142716,IIS,2026-12-08,,no rule,,undisclosed,Windows HTTP Protocol Stack Denial of Service Vulnerability
+CVE-2026-142748,ASP.NET,2026-12-08,yes,rule,cve_2026_142748,,.NET Framework Remote Code Execution Vulnerability
+CVE-2026-145297,IIS,2026-12-08,,no rule,,undisclosed,Windows Internet Information Services Information Disclosure Vulnerability
+CVE-2026-145705,IIS,2026-12-08,yes,rule,cve_2026_145705,,Windows HTTP.sys Information Disclosure Vulnerability

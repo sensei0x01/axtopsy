@@ -1,0 +1,26 @@
+id: cve_2011_0419
+name: Apache directory listing wildcard overload
+author: sensei0x01
+severity: medium
+cve: [CVE-2011-0419]
+owasp: [A06, A03]
+cwe: 770
+mitre: [T1499.002]
+where: [url]
+meaning: Someone sent a long wildcard filter to a directory listing, which keeps old Apache versions busy.
+next_step: Check server load at this time, and whether directory listings are on.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_22.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-0419
+
+patterns:
+  - '[?&;]p=[^&;]{0,60}(?:\*\?|\?\*|\*[^&;*]?){10}'
+
+tests:
+  match:
+    - '/?P=*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?*?'
+    - '/files/?C=N;O=D;P=*?*?*?*?*?*?*?*?*?*?*?*?'
+  ignore:
+    - '/files/?P=*.zip'
+    - '/files/?C=N;O=D'
+    - '/?p=12'

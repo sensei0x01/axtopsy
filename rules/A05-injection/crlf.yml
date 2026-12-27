@@ -1,0 +1,21 @@
+id: crlf
+name: Header injection (CRLF)
+author: sensei0x01
+severity: medium
+owasp: [A05]
+cwe: 113
+mitre: [T1190]
+where: [url]
+meaning: Someone tried to add their own headers to the server's answer.
+next_step: Repeat the request in a test system and look for the added header.
+
+patterns:
+  - '[\r\n]\s*(?:set-cookie|location|content-(?:type|length)|x-[\w-]{1,40})\s*:'
+
+tests:
+  match:
+    - '/r?u=x%0d%0aSet-Cookie:%20a=b'
+    - '/r?u=x%0aLocation:%20https://evil.example'
+  ignore:
+    - '/r?u=line%0aline'
+    - '/docs/set-cookie'

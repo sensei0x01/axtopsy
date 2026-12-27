@@ -1,0 +1,26 @@
+id: cve_2025_58098
+name: Apache server-side include command injection
+author: sensei0x01
+severity: medium
+cve: [CVE-2025-58098]
+owasp: [A05, A03]
+cwe: 201
+mitre: [T1190, T1059]
+where: [url]
+meaning: Someone sent shell characters to a page with server-side includes. Apache before 2.4.66 can pass them to a command.
+next_step: Check whether the page uses an exec cmd include and mod_cgid is loaded, then look for new processes.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2025-58098
+
+patterns:
+  - '\.shtml?\?[^ ]{0,200}(?:[;|`]|\$\(|&&)'
+
+tests:
+  match:
+    - '/status.shtml?;id'
+    - '/a/b.shtml?x=$(id)'
+    - '/index.shtml?a%7Cwhoami'
+  ignore:
+    - '/status.shtml?page=2&x=1'
+    - '/index.html?a;b'

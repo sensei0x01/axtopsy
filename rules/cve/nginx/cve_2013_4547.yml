@@ -1,0 +1,26 @@
+id: cve_2013_4547
+name: nginx space and null byte bypass
+author: sensei0x01
+severity: high
+cve: [CVE-2013-4547]
+owasp: [A01, A03]
+cwe: 20
+mitre: [T1190, T1505.003]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone sent a space and a null byte before an extension, so that old nginx versions run an uploaded file as a script.
+next_step: Look for an uploaded file whose name ends in a space, and check that nginx is newer than 1.5.6.
+references:
+  - https://nginx.org/en/security_advisories.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2013-4547
+
+patterns:
+  - '(?: |%20)(?:\\x00|\x00|%00)[^?]{0,20}\.\w{2,5}'
+
+tests:
+  match:
+    - '/uploads/a.jpg \x00.php'
+    - '/uploads/a.gif%20%00.php'
+  ignore:
+    - '/uploads/a%20b.jpg'
+    - '/a%00.jpg'

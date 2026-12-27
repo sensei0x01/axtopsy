@@ -1,0 +1,28 @@
+id: encoded_evasion
+name: Double-encoded or null-byte evasion
+author: sensei0x01
+severity: medium
+owasp: [A05]
+cwe: 116
+mitre: [T1027]
+where: [raw_url]
+only_if_answered: true
+meaning: The request was encoded in an unusual way, often to slip past a filter.
+next_step: Read the decoded request, and check whether a firewall or proxy let it through.
+
+patterns:
+  - '%25(?:2e|2f|5c|27|3c|00)'
+  - '%00'
+  - '\.%2e/'
+  - '%2e%2e'
+  - '%c0%a[ef]'
+
+tests:
+  match:
+    - '/%252e%252e%252fetc'
+    - '/a.php%00.jpg'
+    - '/cgi-bin/.%2e/x'
+    - '/%c0%af'
+  ignore:
+    - '/a%20b'
+    - '/50%25-off'

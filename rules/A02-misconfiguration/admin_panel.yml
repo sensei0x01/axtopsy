@@ -1,0 +1,23 @@
+id: admin_panel
+name: Admin interface probe
+author: sensei0x01
+severity: low
+owasp: [A02]
+cwe: 16
+mitre: [T1595.003]
+where: [url]
+only_if_answered: true
+meaning: Someone looked for a login or administration page.
+next_step: Check whether the page should be reachable from the internet.
+
+patterns:
+  - '/(?:phpmyadmin|pma|adminer(?:-[\d.]+)?\.php|manager/(?:html|text)|solr/admin|hudson|jenkins/script|wp-admin/(?:install|setup-config)\.php)\b'
+
+tests:
+  match:
+    - '/phpmyadmin/'
+    - '/manager/html'
+    - '/wp-admin/install.php'
+  ignore:
+    - '/manager/profile'
+    - '/admin-services'

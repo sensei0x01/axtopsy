@@ -1,0 +1,25 @@
+id: cve_2017_7269
+name: WebDAV PROPFIND request (IIS 6)
+author: sensei0x01
+severity: low
+cve: [CVE-2017-7269]
+owasp: [A05, A03]
+cwe: 120
+mitre: [T1190]
+where: [url]
+method: [PROPFIND]
+meaning: A WebDAV request of the kind used against IIS 6 on Windows Server 2003. Normal WebDAV programs send it too.
+next_step: It matters only on IIS 6. There, treat it as an attack and look for new processes started by w3wp.exe.
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2017-7269
+
+patterns:
+  - '^/'
+
+tests:
+  match:
+    - 'PROPFIND / 207'
+    - 'PROPFIND / 500'
+  ignore:
+    - 'GET / 200'
+    - 'OPTIONS / 200'

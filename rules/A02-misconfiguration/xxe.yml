@@ -1,0 +1,21 @@
+id: xxe
+name: XML external entity
+author: sensei0x01
+severity: high
+owasp: [A02]
+cwe: 611
+mitre: [T1190]
+where: [url]
+meaning: Someone sent XML that tries to read local files or reach internal systems.
+next_step: Check whether the endpoint parses XML, and whether external entities are disabled.
+
+patterns:
+  - '<!(?:entity|doctype)\b'
+
+tests:
+  match:
+    - '/x?xml=%3C!DOCTYPE%20a%3E'
+    - '/x?xml=%3C!ENTITY%20b%20SYSTEM%20%22file:///etc/passwd%22%3E'
+  ignore:
+    - '/x?xml=%3Citem%3E1%3C/item%3E'
+    - '/docs/doctype'

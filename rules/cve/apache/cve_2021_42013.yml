@@ -1,0 +1,31 @@
+id: cve_2021_42013
+name: Apache 2.4.50 double-encoded path traversal
+author: sensei0x01
+severity: critical
+cve: [CVE-2021-42013]
+owasp: [A01, A03]
+cwe: 22
+mitre: [T1190, T1083]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone used a double-encoded ../ to get past the incomplete fix in Apache 2.4.50.
+next_step: Check whether the server ran Apache 2.4.49 or 2.4.50. Look for new processes started by Apache at this time.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://lionic.com/news/2021/12/05/multiple-vulnerabilities-in-recent-apache-web-server/
+  - https://nvd.nist.gov/vuln/detail/CVE-2021-42013
+
+patterns:
+  - '%%32(?:%65|e)'
+  - '%2%65'
+  - '%%2e|%252e%252e/[^?]{0,200}(?:bin/|etc/)'
+
+tests:
+  match:
+    - '/cgi-bin/.%%32%65/.%%32%65/bin/sh'
+    - '/icons/%%32%65%%32%65/etc/passwd'
+    - '/cgi-bin/.%2%65/.%2%65/etc/passwd'
+    - '/cgi-bin/%252e%252e/%252e%252e/etc/passwd'
+  ignore:
+    - '/sale-50%25-off'
+    - '/a%20b/c'

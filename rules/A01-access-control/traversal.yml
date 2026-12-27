@@ -1,0 +1,41 @@
+id: traversal
+name: Path traversal / local file inclusion
+author: sensei0x01
+severity: high
+owasp: [A01]
+cwe: 22
+mitre: [T1190, T1083]
+where: [url]
+sign_of_success: failed_then_answered
+meaning: Someone tried to read files outside the website's folder.
+next_step: For 2xx answers, compare the size with the real file, such as /etc/passwd.
+
+patterns:
+  - '\.{4,}[/\\]{2,}'
+  - '\.\.;[/\\]'
+  - '=\.\.[/\\]{1,3}[\w.-]'
+  - '=[a-z]:[/\\]{1,4}(?:windows|users|inetpub|program|boot|xampp|wamp)'
+  - '(?:\.\.[/\\]+){2,}'
+  - '/etc/(?:passwd|shadow|group|hosts)\b'
+  - '/proc/self/'
+  - '\b(?:boot|win)\.ini\b'
+  - 'windows[/\\]system32'
+  - 'php://(?:filter|input)'
+  - '(?:expect|phar|zip|glob)://'
+  - '=data:[^&]{0,60}base64'
+
+tests:
+  match:
+    - '/d?f=../../../etc/passwd'
+    - '/d?f=%2e%2e%2f%2e%2e%2fconfig'
+    - '/p?page=php://filter/convert.base64-encode/resource=index'
+    - '/d?f=..%5c..%5cwindows%5csystem32%5cdrivers'
+    - '/d?f=....//....//config'
+    - '/app/..;/manager/html'
+    - '/p?page=../config.php'
+    - '/d?f=c:%5cwindows%5cwin.ini'
+  ignore:
+    - '/search?q=wait....+what'
+    - '/a/../b'
+    - '/etc/shop'
+    - '/files/report.pdf'

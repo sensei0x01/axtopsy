@@ -1,0 +1,29 @@
+id: cve_2026_42945
+name: NGINX Rift (rewrite module overflow)
+author: sensei0x01
+severity: critical
+cve: [CVE-2026-42945]
+owasp: [A03]
+cwe: 122
+mitre: [T1190]
+where: [raw_url]
+meaning: The address holds a long run of characters that nginx has to expand, which overflows memory in versions before 1.30.1.
+next_step: Look in the nginx error log for worker processes that crashed at this time, then for new processes under the nginx user.
+references:
+  - https://nginx.org/en/security_advisories.html
+  - https://tryhackme.com/room/cve202642945
+  - https://www.securenexus.ai/blog/nginx-rift-cve-2026-42945-an-18-year-old-heap-overflow-that-puts-a-third-of-the/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-42945
+
+patterns:
+  - '^/[^?]{0,300}(?:[+&%]{60}|[&%]{30})'
+  - '^/[^?]{0,300}(?:%2b|%26|%25){30}'
+
+tests:
+  match:
+    - '/api/++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++'
+    - '/api/x%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B'
+  ignore:
+    - '/c++/a+b+c'
+    - '/search?q=++++++++++++++++++++++++++++++++++++++++'
+    - '/a%20b%20c'

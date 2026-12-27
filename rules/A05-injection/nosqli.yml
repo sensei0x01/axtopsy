@@ -1,0 +1,22 @@
+id: nosqli
+name: NoSQL injection
+author: sensei0x01
+severity: high
+owasp: [A05]
+cwe: 943
+mitre: [T1190]
+where: [url]
+meaning: Someone tried to change a NoSQL query, often to log in without a password.
+next_step: Check the application log for a login at this time, and how the parameter is validated.
+
+patterns:
+  - '\[\$(?:ne|eq|gte?|lte?|n?in|regex|where|exists|or|and)\]'
+  - '[''"]?\$(?:ne|gte?|lte?|n?in|regex|where|exists|or)[''"]?\s*:'
+
+tests:
+  match:
+    - '/login?user[$ne]=x&pass[$ne]=x'
+    - '/u?q=%7B%22$gt%22:%22%22%7D'
+  ignore:
+    - '/api/items?filter[price]=10'
+    - '/pay?amount=$20'

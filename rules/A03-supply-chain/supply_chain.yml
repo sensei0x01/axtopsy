@@ -1,0 +1,22 @@
+id: supply_chain
+name: Dependency or build file request
+author: sensei0x01
+severity: medium
+owasp: [A03, A01]
+cwe: 538
+mitre: [T1592.002]
+where: [url]
+meaning: Someone asked for files that list the software your site is built with.
+next_step: If any answered 2xx, block access, and check the listed versions for known flaws.
+
+patterns:
+  - '/(?:package(?:-lock)?\.json|yarn\.lock|pnpm-lock\.yaml|composer\.(?:json|lock)|vendor/composer/installed\.json|requirements\.txt|pipfile(?:\.lock)?|poetry\.lock|gemfile(?:\.lock)?|pom\.xml|build\.gradle|go\.(?:mod|sum)|cargo\.lock|jenkinsfile|dockerfile|docker-compose\.ya?ml|\.gitlab-ci\.yml|\.travis\.yml|\.circleci/|\.github/)(?=$|[/?\w])'
+
+tests:
+  match:
+    - '/package.json'
+    - '/composer.lock'
+    - '/.github/workflows/ci.yml'
+  ignore:
+    - '/docs/package'
+    - '/packages.html'

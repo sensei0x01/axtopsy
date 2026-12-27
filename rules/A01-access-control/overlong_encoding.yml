@@ -1,0 +1,30 @@
+id: overlong_encoding
+name: Path characters hidden in invalid encoding
+author: sensei0x01
+severity: high
+owasp: [A01]
+cwe: 22
+mitre: [T1190, T1027]
+where: [raw_url]
+sign_of_success: answered
+meaning: Dots or slashes were written in an invalid form that no browser produces, to get a path past a filter.
+next_step: Decode the address by hand. If it was answered 2xx, compare the size with the file it names.
+references:
+  - https://owasp.org/www-community/attacks/Path_Traversal
+
+patterns:
+  - '(?:%25|%)c0(?:%25|%)(?:ae|af|2e|2f|5c|5e|9v|qf)'
+  - '(?:%25|%)c1(?:%25|%)(?:9c|1c|af|pc|8s)'
+  - '(?:%25|%)e0(?:%25|%)80(?:%25|%)a[ef]'
+  - '(?:%25|%)f[08c](?:(?:%25|%)80){2,4}(?:%25|%)a[ef]'
+  - '%%32%%65|%%35%%63|%%32%%66|%u221[56]|%u002e'
+
+tests:
+  match:
+    - '/a/..%c0%af..%c0%afetc/x'
+    - '/a/%c0%ae%c0%ae/x'
+    - '/scripts/..%c1%1c../winnt/x'
+  ignore:
+    - '/search?q=caf%C3%A9'
+    - '/%C3%A0%20la%20carte'
+    - '/a%2eb%2fc'

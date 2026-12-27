@@ -1,0 +1,27 @@
+id: ldap_xpath
+name: LDAP / XPath injection
+author: sensei0x01
+severity: high
+owasp: [A05]
+cwe: 90
+mitre: [T1190]
+where: [url]
+meaning: Someone tried to change a directory or XML query, often to bypass a login.
+next_step: Check the directory server log at this time.
+
+patterns:
+  - '\*\)\s*\(\s*[|&!(]?\s*\(?\w{1,40}\s*='
+  - '\)\s*\(\s*[|&]\s*\('
+  - '/text\(\)'
+  - '\bstring-length\s*\('
+  - '\bcount\s*\(\s*/'
+  - '\bsubstring\s*\(\s*name\s*\('
+
+tests:
+  match:
+    - '/find?user=*)(uid=*))(|(uid=*'
+    - '/x?q=/user/text()'
+    - '/x?q=count(/user)'
+  ignore:
+    - '/x?expr=(a)(b)'
+    - '/count/(5)'

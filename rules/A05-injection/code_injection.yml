@@ -1,0 +1,25 @@
+id: code_injection
+name: Code or server-side include injection
+author: sensei0x01
+severity: high
+owasp: [A05]
+cwe: 94
+mitre: [T1190, T1059]
+where: [url]
+meaning: Someone tried to run program code or server-side includes through a parameter.
+next_step: Check for new files, child processes and errors at this time.
+
+patterns:
+  - '\b(?:system|passthru|shell_exec|proc_open|popen|eval|assert|base64_decode|phpinfo|file_put_contents)\s*\('
+  - '<!--\s*#\s*(?:exec|include|echo)\b'
+  - '<\?(?:php|=)'
+  - '__import__\s*\('
+
+tests:
+  match:
+    - '/p?x=system(''id'')'
+    - '/p?x=%3C?php%20echo%201;'
+    - '/p?x=%3C!--%23exec%20cmd=%22ls%22--%3E'
+  ignore:
+    - '/search?q=how+to+system+design'
+    - '/p/system-monitor'

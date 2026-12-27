@@ -1,0 +1,28 @@
+id: private_key
+name: Private key or keystore request
+author: sensei0x01
+severity: high
+owasp: [A04]
+cwe: 321
+mitre: [T1552.004]
+where: [url]
+sign_of_success: answered
+meaning: Someone asked for a private key or certificate store.
+next_step: If any answered 2xx, revoke and replace the key at once.
+
+patterns:
+  - '/(?!(?:[\w-]{0,40}[-_.])?(?:ca|cacert|ca-?bundle|chain|fullchain|cert|certificate|public|pub|public[-_]?key|root)\.(?:pem|key)(?:$|\?))[^/?]{0,120}\.(?:pem|key|p12|pfx|jks|keystore|ppk|kdbx)(?=$|\?)'
+  - '\bid_(?:rsa|dsa|ecdsa|ed25519)\b(?!\.pub)'
+
+tests:
+  match:
+    - '/certs/server.key'
+    - '/.ssh/id_rsa'
+    - '/site.pfx'
+  ignore:
+    - '/certs/ca.pem'
+    - '/files/public.key'
+    - '/ssl/fullchain.pem'
+    - '/keys'
+    - '/monkey'
+    - '/id_rsa.pub'

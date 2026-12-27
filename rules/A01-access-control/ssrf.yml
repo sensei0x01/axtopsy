@@ -1,0 +1,30 @@
+id: ssrf
+name: Server-side request forgery
+author: sensei0x01
+severity: medium
+owasp: [A01]
+cwe: 918
+mitre: [T1190]
+where: [url]
+meaning: Someone tried to make the server send requests to itself or to internal systems.
+next_step: Check outbound connections, and which internal services the server can reach.
+
+patterns:
+  - '=(?:gopher|dict|file)://'
+  - '=https?://(?:127\.|localhost\b|0\.0\.0\.0|\[::1\])'
+
+  - '[?&](?!(?:next|return\w*|redirect\w*|redir|continue|goto|service|back|referr?er)=)[\w.\[\]-]{1,60}=https?://(?:10\.\d|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)'
+  - '=https?://(?:0x[0-9a-f]{8}|\d{8,10})(?=$|[:/&])'
+
+tests:
+  match:
+    - '/f?u=http://127.0.0.1:8080/'
+    - '/f?u=gopher://10.0.0.1:6379/'
+    - '/f?u=http://localhost/admin'
+    - '/f?u=http://10.0.0.5/admin'
+    - '/f?u=http://192.168.1.1/'
+    - '/f?u=http://2130706433/'
+  ignore:
+    - '/login?next=http://10.0.0.5/home'
+    - '/f?u=https://shop.example/'
+    - '/blog/localhost-explained'

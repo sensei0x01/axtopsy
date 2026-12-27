@@ -1,0 +1,26 @@
+id: cve_2026_105519
+name: IIS access bypass with a session token and traversal
+author: sensei0x01
+severity: high
+cve: [CVE-2026-105519]
+owasp: [A01, A03]
+cwe: 41
+mitre: [T1190]
+where: [url]
+sign_of_success: answered
+meaning: Someone combined a fake session token with ../ to reach a page that needs a login.
+next_step: Find the page that was reached, and check whether the client had logged in. The fix is in the December 2026 updates.
+references:
+  - https://corgea.com/research/nemesiis-cve-2026-142748-aspnet-iis2bleed-cve-2026-105519-december-2026
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-105519
+
+patterns:
+  - '/\([asfx]\([^)/]{0,80}\)\)[^?]{0,300}[/\\]\.\.[/\\]'
+
+tests:
+  match:
+    - '/(X(A))/../admin/default.aspx'
+    - '/(S(x))/a/..\..\secret.aspx'
+  ignore:
+    - '/(S(aaaaaaaaaaaaaaaaaaaaaaaa))/default.aspx'
+    - '/a/../b'

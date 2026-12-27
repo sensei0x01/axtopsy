@@ -1,0 +1,25 @@
+id: cve_2019_10092
+name: Apache error page link injection
+author: sensei0x01
+severity: medium
+cve: [CVE-2019-10092]
+owasp: [A05, A03]
+cwe: 79
+mitre: [T1566.002]
+where: [url]
+meaning: Someone began an address with a backslash and a host name. Old Apache error pages turned it into a link to that host.
+next_step: Check whether the host in the address is used for phishing, and who opened the link.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2019-10092
+
+patterns:
+  - '^/\\{1,2}[\w-]+(?:\.[\w-]+)+(?:/|$|\?)'
+
+tests:
+  match:
+    - '/%5cevil.example/login.html'
+    - '/%5C%5cevil.example/'
+  ignore:
+    - '/a%5cb.example/'
+    - '/evil.example/'

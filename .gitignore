@@ -1,0 +1,25 @@
+# Reports and evidence: never commit these from a real case
+axtopsy_report/
+*_[0-9]*T[0-9]*Z*.html
+*_[0-9]*T[0-9]*Z*.json
+*_[0-9]*T[0-9]*Z*.xml
+*_[0-9]*T[0-9]*Z*.csv
+*_[0-9]*T[0-9]*Z*.sha256
+*.log
+*.log.*
+evidence/
+
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

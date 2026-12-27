@@ -1,0 +1,25 @@
+id: cve_2015_1635
+name: Refused byte range (possible MS15-034 probe)
+author: sensei0x01
+severity: low
+cve: [CVE-2015-1635]
+owasp: [A03]
+cwe: 20
+mitre: [T1595.002]
+where: [url]
+status: [416]
+meaning: The server refused a byte range. Checks for the HTTP.sys flaw MS15-034 cause this answer, but broken downloads do too. Large files such as video are left out.
+next_step: Look for several of these from one client on small files, then for server crashes. Check for the April 2015 update.
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2015-1635
+
+patterns:
+  - '^/(?:$|[^?]{0,300}\.(?:html?|aspx?|css|js|txt|ico|gif|png|jpe?g)$)'
+
+tests:
+  match:
+    - 'GET / 416'
+    - 'GET /iisstart.htm 416'
+  ignore:
+    - 'GET / 200'
+    - 'GET /video.mp4 416'

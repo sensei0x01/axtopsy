@@ -1,0 +1,21 @@
+id: logic_tampering
+name: Negative price or quantity
+author: sensei0x01
+severity: medium
+owasp: [A06]
+cwe: 841
+mitre: []
+where: [url]
+meaning: Someone sent a negative price or quantity, hoping for a discount or refund.
+next_step: Check orders and payments from this address.
+
+patterns:
+  - '[?&](?:qty|quantity|amount|price|total|cost)=-\d'
+
+tests:
+  match:
+    - '/cart?item=4&qty=-3'
+    - '/pay?amount=-100'
+  ignore:
+    - '/cart?item=4&qty=3'
+    - '/size?range=10-20'

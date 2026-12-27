@@ -1,0 +1,26 @@
+id: cve_2013_1862
+name: Terminal commands hidden in the address
+author: sensei0x01
+severity: medium
+cve: [CVE-2013-1862]
+owasp: [A05, A03]
+cwe: 117
+mitre: [T1190, T1070]
+where: [url]
+meaning: Someone put terminal control codes in the address. They can change what is shown, or worse, when someone reads the log in a terminal.
+next_step: Do not print the raw log in a terminal; use a viewer that shows control codes as text.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_22.html
+  - https://bugzilla.redhat.com/show_bug.cgi?id=953729
+  - https://nvd.nist.gov/vuln/detail/CVE-2013-1862
+
+patterns:
+  - '(?:\x1b|\\x1b)[\[\]P_^]'
+
+tests:
+  match:
+    - '/%1b%5d2;title%07'
+    - '/a?x=%1B[31mred'
+  ignore:
+    - '/a?x=%5b31m'
+    - '/esc[1]'

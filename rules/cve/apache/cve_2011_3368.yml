@@ -1,0 +1,28 @@
+id: cve_2011_3368
+name: Apache mod_proxy reverse proxy bypass
+author: sensei0x01
+severity: high
+cve: [CVE-2011-3368, CVE-2011-3639, CVE-2011-4317]
+owasp: [A01, A03]
+cwe: 20
+mitre: [T1190]
+where: [raw_url]
+meaning: Someone sent an address without a leading slash, which made old Apache reverse proxies connect to internal servers.
+next_step: Check the RewriteRule and ProxyPassMatch lines, and which internal host was named after the @ sign.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_22.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-3368
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-3639
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-4317
+
+patterns:
+  - '^(?:[\w.+-]{0,60}:)?\d{0,5}@[\w.\[-]'
+
+tests:
+  match:
+    - '@internal.example/admin'
+    - 'x:@10.0.0.5/'
+    - '10:8080@10.0.0.5/'
+  ignore:
+    - '/@user/profile'
+    - '/mail?to=a@b.example'

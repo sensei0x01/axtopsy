@@ -1,0 +1,22 @@
+id: cloud_metadata
+name: Cloud metadata access (SSRF)
+author: sensei0x01
+severity: medium
+owasp: [A01]
+cwe: 918
+mitre: [T1190, T1552.005]
+where: [url]
+meaning: Someone tried to make the server read its own cloud credentials from an internal address.
+next_step: Check outbound connections. If a metadata address answered, replace the server's cloud credentials.
+
+patterns:
+  - '169\.254\.169\.254'
+  - 'metadata\.google\.internal'
+
+tests:
+  match:
+    - '/f?u=http://169.254.169.254/latest/meta-data/'
+    - '/f?u=http://metadata.google.internal/computeMetadata/v1/'
+  ignore:
+    - '/f?ip=169.254.1.1'
+    - '/docs/cloud-metadata'

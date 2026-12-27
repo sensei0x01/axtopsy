@@ -1,0 +1,27 @@
+id: cve_2026_141133
+name: nginx memory leak through a null byte
+author: sensei0x01
+severity: medium
+cve: [CVE-2026-141133]
+owasp: [A02, A03]
+cwe: 908
+mitre: [T1190]
+where: [raw_url]
+only_if_answered: true
+meaning: Someone put a null byte in the path. Some nginx setups before 1.30.9 then return pieces of server memory.
+next_step: Check whether root or alias uses a variable and the document root is shown to clients, for example in a header.
+references:
+  - https://nginx.org/en/security_advisories.html
+  - https://computingforgeeks.com/nginx-cve-2026-141133/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141133
+
+patterns:
+  - '^/[^?]{0,500}(?:%00|\\x00)'
+
+tests:
+  match:
+    - '/a%00b/'
+    - '/tenant%00/index.html'
+  ignore:
+    - '/a?x=%00'
+    - '/a%20b'

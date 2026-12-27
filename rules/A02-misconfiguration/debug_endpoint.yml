@@ -1,0 +1,25 @@
+id: debug_endpoint
+name: Debug or API documentation endpoint
+author: sensei0x01
+severity: low
+owasp: [A02]
+cwe: 489
+mitre: [T1592.002]
+where: [url]
+only_if_answered: true
+meaning: Someone asked for a debug page or API documentation, which can reveal internals.
+next_step: Check whether the page should be public.
+
+patterns:
+  - '/(?:actuator|_profiler|telescope|debug/(?:pprof|vars|default)|__debug__|swagger(?:-ui)?|openapi\.json|v[23]/api-docs|console/login|h2-console)(?=$|[/?.])'
+  - 'xdebug_session_start='
+  - '__schema\b'
+
+tests:
+  match:
+    - '/actuator'
+    - '/swagger-ui/index.html'
+    - '/graphql?query={__schema{types{name}}}'
+  ignore:
+    - '/debugging-tips'
+    - '/shop/actuators'

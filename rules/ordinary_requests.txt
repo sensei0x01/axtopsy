@@ -1,0 +1,88 @@
+# Ordinary requests that no rule may match. --test-rules checks every rule against
+# each line. Found a false alarm? Add the request here, with private data removed.
+#
+# Paths and queries
+/
+/index.html
+/index.php
+/robots.txt
+/favicon.ico
+/static/app.css?v=3.2.1
+/static/js/main.4f2a1c.js
+/img/a.jpg?w=200
+/uploads/2026/12/photo.jpg
+/wp-content/uploads/2026/12/menu.pdf
+/wp-login.php
+/wp-admin/admin-ajax.php
+/wp-json/wp/v2/posts?per_page=10&page=2
+/search?q=how+to+system+design
+/search?q=drop+table+runner+for+sale
+/search?q=select+shoes+from+italy
+/search?q=select+a+plan+from+list
+/search?q=price+or+quality+%3D+1
+/search?q=cats+%26+dogs%3B+birds
+/search?q=O%27Reilly+books
+/search?q=caf%C3%A9+cr%C3%A8me
+/search?q=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7
+/search?q=script+writing+and+order
+/search?q=50%25+off
+/a?name=O%27Brien
+/blog/union-square-select-shop
+/blog/access-logs
+/blog/prototype-pollution-explained
+/docs/package
+/docs/javascript/functions
+/roles?role=editor
+/list?page=1&sort=price&order=asc
+/login?next=/account
+/login?next=https://shop.example/cart
+/oauth/callback?code=4%2F0AbCdEf&state=xyz123
+/api/items?filter[price]=10&filter[color]=red
+/api/orders?from=2026-12-01T00:00:00Z&to=2026-12-31T23:59:59Z
+/api/v2/users/1042/settings
+/graphql?query=%7Bproducts%7Bname%7D%7D
+/monkey
+/keys
+/catalog
+/p/system-monitor
+/count/(5)
+/wiki/Foo_(bar)
+/x?expr=(a)(b)
+/math?q=2*(3)
+/go?u=%7B%22a%22:1%7D
+/c?total=25&utm_source=newsletter&utm_medium=email
+/map?lat=30.0444&lng=31.2357
+/changelog
+/error
+/product/77
+/files/report.pdf
+/img/a.jpg%3Fv=2
+/what-is-this%3F
+/@user/profile
+/c++/reference
+/~user/index.html
+/(S(lit3py55t21z5v55vlm25s55))/Default.aspx
+/status.shtml?page=2
+/dav/files/report.docx
+/blog/usr-bin-env-explained
+/a%20b%26c/d%2Be
+/s?q=%C2%ADword
+/search?q=union+select+committee
+/images/captcha.php
+/img/thumb.php?src=a.jpg&w=200
+/certs/ca.pem
+/files/public.key
+/account/cart/update
+/assets/config.json
+/list.php?sort=id&dir=asc
+/view?file=report-2026.pdf
+/blog-info
+#
+# User-Agent and Referer values
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15
+Mozilla/5.0 (Linux; Android 15; id-id; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
+Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148
+curl/8.5.0
+python-requests/2.32.3

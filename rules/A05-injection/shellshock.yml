@@ -1,0 +1,21 @@
+id: shellshock
+name: Shellshock
+author: sensei0x01
+severity: critical
+owasp: [A05, A03]
+cwe: 78
+mitre: [T1190, T1059.004]
+where: [url, headers]
+meaning: Someone tried to run shell commands through an old flaw in Bash.
+next_step: Check the Bash version and whether CGI scripts are enabled. Look for new processes at this time.
+
+patterns:
+  - '\(\)\s*\{[^}]{0,200}\}\s*;'
+
+tests:
+  match:
+    - '() { :; }; /bin/bash -c id'
+    - '() { ignored; }; echo vulnerable'
+  ignore:
+    - 'Mozilla/5.0 (X11; Linux x86_64)'
+    - '/js?f=function(){}'

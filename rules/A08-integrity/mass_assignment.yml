@@ -1,0 +1,24 @@
+id: mass_assignment
+name: Mass assignment / prototype pollution
+author: sensei0x01
+severity: medium
+owasp: [A08]
+cwe: 915
+mitre: [T1190]
+where: [url]
+meaning: Someone added a field such as is_admin, hoping that the application would accept it.
+next_step: Check whether that account's role or rights changed.
+
+patterns:
+  - '__proto__'
+  - 'constructor(?:\[|\.)prototype'
+  - '[?&](?:user\[)?(?:is_?admin|admin|is_?superuser|user_?role|role|privilege)\]?=(?:1|true|admin\w*|root)(?=$|&)'
+
+tests:
+  match:
+    - '/profile?name=a&is_admin=true'
+    - '/x?__proto__[a]=1'
+    - '/signup?role=admin'
+  ignore:
+    - '/roles?role=editor'
+    - '/blog/prototype-pollution-explained'

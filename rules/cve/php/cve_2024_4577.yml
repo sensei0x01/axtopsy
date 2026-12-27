@@ -1,0 +1,29 @@
+id: cve_2024_4577
+name: PHP-CGI option injection on Windows
+author: sensei0x01
+severity: critical
+cve: [CVE-2024-4577]
+owasp: [A05, A03]
+cwe: 78
+mitre: [T1190, T1059]
+where: [raw_url]
+meaning: Someone used the character %AD, which Windows turns into a dash, to pass options to PHP and run code.
+next_step: Check whether PHP runs as CGI on Windows, for example with XAMPP. Look for php-cgi.exe starting other programs.
+references:
+  - https://www.crowdsec.net/blog/detect-and-block-cve-2024-4577-exploitation-attempts
+  - https://www.sonicwall.com/blog/windows-php-servers-in-cgi-mode-vulnerable-to-exploitation-cve-2024-4577
+  - https://nvd.nist.gov/vuln/detail/CVE-2024-4577
+
+patterns:
+  - '\?%ad[a-z]'
+  - '%add(?:\+|%20)\w'
+
+tests:
+  match:
+    - '/php-cgi/php-cgi.exe?%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input'
+    - '/test.php?%ads'
+    - '/a.php?x+%ADd+cgi.force_redirect%3d0'
+  ignore:
+    - '/s?q=%C2%ADword'
+    - '/a.php?add=1'
+    - '/s?q=caf%E9'

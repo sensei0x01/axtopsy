@@ -1,0 +1,25 @@
+id: cve_2011_3415
+name: ASP.NET login redirect to another site
+author: sensei0x01
+severity: low
+cve: [CVE-2011-3415]
+owasp: [A01, A03]
+cwe: 601
+mitre: [T1566.002]
+where: [url]
+meaning: Someone made a login link that sends the user to another site after logging in.
+next_step: Check whether the target site is a known partner, and who followed the link.
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2011-3415
+
+patterns:
+  - '[?&]returnurl=\s*(?:(?:https?|ftp):)?[/\\]{2}[\w.-]'
+
+tests:
+  match:
+    - '/Login.aspx?ReturnUrl=%2f%2fevil.example'
+    - '/login?ReturnUrl=https://evil.example/'
+    - '/a?x=1&ReturnUrl=\\evil.example'
+  ignore:
+    - '/Login.aspx?ReturnUrl=%2fhome'
+    - '/login?ReturnUrl=/a//b'

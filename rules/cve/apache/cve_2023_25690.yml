@@ -1,0 +1,26 @@
+id: cve_2023_25690
+name: Apache mod_proxy request splitting
+author: sensei0x01
+severity: high
+cve: [CVE-2023-25690]
+owasp: [A06, A03]
+cwe: 444
+mitre: [T1190]
+where: [raw_url]
+meaning: Someone hid a second request inside the address, so that the proxy would pass both to the server behind it.
+next_step: Compare the proxy log with the log of the server behind it. Check rewrite rules that copy the address into a query string.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://www.rapid7.com/blog/post/ra-cve-2023-25690-analysis/
+  - https://nvd.nist.gov/vuln/detail/CVE-2023-25690
+
+patterns:
+  - '(?:%20|\+)HTTP/1\.[01](?:%0d)?%0a'
+
+tests:
+  match:
+    - '/1%20HTTP/1.1%0d%0aHost:%20localhost%0d%0a%0d%0aGET%20/x'
+    - '/categories/1%20HTTP/1.1%0d%0aFoo:%20bar'
+  ignore:
+    - '/docs/HTTP/1.1'
+    - '/search?q=what+is+HTTP/1.1'

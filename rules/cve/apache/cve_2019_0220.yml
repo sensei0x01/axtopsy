@@ -1,0 +1,28 @@
+id: cve_2019_0220
+name: Repeated slashes to pass a path rule
+author: sensei0x01
+severity: low
+cve: [CVE-2019-0220, CVE-2021-30641]
+owasp: [A01, A03]
+cwe: 706
+mitre: [T1190]
+where: [raw_url]
+sign_of_success: failed_then_answered
+only_if_answered: true
+meaning: An address began with two or more slashes and was answered. Old Apache versions could then skip rules written for a single slash. Badly written links do this too.
+next_step: Check whether the same address with one slash is refused.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2019-0220
+  - https://nvd.nist.gov/vuln/detail/CVE-2021-30641
+
+patterns:
+  - '^/{2,}[^/?]+/?'
+
+tests:
+  match:
+    - '//admin/'
+    - '///private/a.txt'
+  ignore:
+    - '/admin//x'
+    - '/a?u=//b'

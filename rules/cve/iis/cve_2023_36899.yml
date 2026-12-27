@@ -1,0 +1,29 @@
+id: cve_2023_36899
+name: ASP.NET cookieless path bypass
+author: sensei0x01
+severity: high
+cve: [CVE-2023-36899, CVE-2023-36560]
+owasp: [A01, A03]
+cwe: 22
+mitre: [T1190]
+where: [url]
+sign_of_success: answered
+meaning: Someone split a protected path with fake session tokens, such as /b/(S(X))in/, so that IIS would not recognise it.
+next_step: Remove the tokens to see the real path, then check whether the client was allowed to open it.
+references:
+  - https://swarm.ptsecurity.com/source-code-disclosure-in-asp-net-apps/
+  - https://nvd.nist.gov/vuln/detail/CVE-2023-36899
+  - https://nvd.nist.gov/vuln/detail/CVE-2023-36560
+
+patterns:
+  - '/\([asfx]\([^)/]{0,80}\)\)/[^?]{0,300}/\([asfx]\([^)/]{0,80}\)\)'
+  - '/[\w-]{1,40}/\([asfx]\([^)/]{0,80}\)\)[a-z]'
+
+tests:
+  match:
+    - '/WebForm/(S(X))/prot/(S(X))ected/target1.aspx'
+    - '/WebForm/(S(X))/b/(S(X))in/target2.aspx'
+    - '/WebForm/pro/(S(X))tected/target1.aspx/(S(X))/'
+  ignore:
+    - '/(S(aaaaaaaaaaaaaaaaaaaaaaaa))/default.aspx'
+    - '/app/(S(abc123))/page.aspx'

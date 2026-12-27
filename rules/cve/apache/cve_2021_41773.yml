@@ -1,0 +1,27 @@
+id: cve_2021_41773
+name: Apache 2.4.49 path traversal
+author: sensei0x01
+severity: critical
+cve: [CVE-2021-41773]
+owasp: [A01, A03]
+cwe: 22
+mitre: [T1190, T1083]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone tried to read files or run commands through a half-encoded ../ that Apache 2.4.49 did not recognise.
+next_step: Check whether the server ran Apache 2.4.49 or 2.4.50. If a request answered 2xx, compare its size with the file it names.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2021-41773
+
+patterns:
+  - '^/[^?]{0,200}/(?:\.%2e|%2e\.|%2e%2e)/'
+
+tests:
+  match:
+    - '/cgi-bin/.%2e/.%2e/.%2e/.%2e/bin/sh'
+    - '/icons/.%2e/%2e%2e/%2e%2e/etc/passwd'
+  ignore:
+    - '/cgi-bin/test.cgi'
+    - '/a?x=/.%2e/'
+    - '/v1%2e2/'

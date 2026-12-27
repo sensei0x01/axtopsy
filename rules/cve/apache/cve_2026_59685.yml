@@ -1,0 +1,27 @@
+id: cve_2026_59685
+name: Windows short file name request
+author: sensei0x01
+severity: low
+cve: [CVE-2026-59685]
+owasp: [A01, A03]
+cwe: 787
+mitre: [T1595.003]
+where: [raw_url]
+meaning: Someone used 8.3 short names, such as PROGRA~1. They reveal hidden files on Windows, and one Apache flaw is triggered by them.
+next_step: Check whether many such requests came from one client. On IIS they also show short name scanning.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-59685
+
+patterns:
+  - '/[\w*]{1,8}(?:~|%7e)\d\*?(?:\.[\w*]{1,4})?(?=$|[/?])'
+
+tests:
+  match:
+    - '/PROGRA~1/'
+    - '/WEB~1.CON'
+    - '/*~1*/a.aspx'
+  ignore:
+    - '/~user/'
+    - '/a~b'
+    - '/file~backup.txt'

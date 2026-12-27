@@ -1,0 +1,27 @@
+id: cve_2024_38473
+name: Apache access rule bypass with an encoded question mark
+author: sensei0x01
+severity: high
+cve: [CVE-2024-38473]
+owasp: [A01, A03]
+cwe: 116
+mitre: [T1190]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone added an encoded question mark and a second script name, to open a protected page without the access rule applying.
+next_step: Check whether the first page in the address is protected, and whether this client got a 2xx answer without logging in.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://devco.re/blog/2024/08/09/confusion-attacks-exploiting-hidden-semantic-ambiguity-in-apache-http-server-en/
+  - https://nvd.nist.gov/vuln/detail/CVE-2024-38473
+
+patterns:
+  - '\.(?:php\d?|cgi|pl)%3f[\w-]{1,40}\.php(?=$|\?)'
+
+tests:
+  match:
+    - '/admin.php%3Fooo.php'
+    - '/a/adminer.php%3fx.php?server=1'
+  ignore:
+    - '/admin.php?file=a.php'
+    - '/index.php%3Fid=3'

@@ -1,0 +1,28 @@
+id: cve_2026_79768
+name: Apache mod_userdir folder disclosure
+author: sensei0x01
+severity: medium
+cve: [CVE-2026-79768]
+owasp: [A01, A03]
+cwe: 55
+mitre: [T1190, T1083]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone used a single dot in a user directory address, which can show files that belong to other users.
+next_step: If a request answered 2xx, check what was listed. Update to Apache 2.4.69 or newer.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-79768
+
+patterns:
+  - '^/(?:~|%7e)(?:[^/?]{0,60}/)?(?:\.|%2e)(?:/|$|\?)'
+
+tests:
+  match:
+    - '/~./'
+    - '/~bob/./'
+    - '/%7E%2e/'
+  ignore:
+    - '/~bob/'
+    - '/~bob/.config'
+    - '/a/./b'

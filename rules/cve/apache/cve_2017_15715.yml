@@ -1,0 +1,26 @@
+id: cve_2017_15715
+name: Apache upload filter bypass with a trailing line break
+author: sensei0x01
+severity: high
+cve: [CVE-2017-15715]
+owasp: [A06, A03]
+cwe: 20
+mitre: [T1190, T1505.003]
+where: [raw_url]
+sign_of_success: answered
+meaning: Someone requested a script whose name ends in a line break. Old Apache versions run such a file although upload filters let it pass.
+next_step: Look for files on disk whose name ends in a line break, and for the upload that created them.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2017-15715
+
+patterns:
+  - '\.(?:php\d?|phtml|phar|jsp|cgi|pl|aspx?)%0a(?=$|\?)'
+
+tests:
+  match:
+    - '/uploads/shell.php%0a'
+    - '/a/b.php%0A?cmd=id'
+  ignore:
+    - '/uploads/shell.php'
+    - '/index.php?x=%0a'

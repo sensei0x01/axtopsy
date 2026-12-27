@@ -1,0 +1,29 @@
+id: xss
+name: Cross-site scripting
+author: sensei0x01
+severity: medium
+owasp: [A05]
+cwe: 79
+mitre: [T1189, T1059.007]
+where: [url, headers]
+meaning: Someone tried to place JavaScript in a page so that it runs in visitors' browsers.
+next_step: Check whether the value was stored or shown unescaped, and who opened the page afterwards.
+
+patterns:
+  - '<\s*/?\s*(?:script|svg|img|iframe|body|object|embed|details|video|marquee)\b'
+  - '\bon(?:error|load|click|mouseover|focus|toggle|pointer\w+)\s*='
+  - '=\s*[''"]?javascript:'
+  - '<[a-z!?][^>]{0,300}(?:[\s/''"]on[a-z]{3,30}\s*=|(?:java|vb)script\s*:)'
+  - '=(?:feed:)?(?:java|vb)script:'
+
+tests:
+  match:
+    - '/q?s=%3Cscript%3Ealert(1)%3C/script%3E'
+    - '/q?s=%22%20onerror=alert(1)'
+    - '/q?u=javascript:alert(1)'
+    - '/p?x=%3Cx%20onxxx=alert(1)%3E'
+    - '/p?x=%3Ca%20href=%22javascript:alert(1)%22%3E'
+  ignore:
+    - '/p?x=a%20%3C%20b%20on%20sale'
+    - '/search?q=script+writing'
+    - '/docs/javascript'

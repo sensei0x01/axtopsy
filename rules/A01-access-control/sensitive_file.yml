@@ -1,0 +1,43 @@
+id: sensitive_file
+name: Sensitive file request
+author: sensei0x01
+severity: medium
+owasp: [A01]
+cwe: 552
+mitre: [T1552.001]
+where: [url]
+sign_of_success: answered
+meaning: Someone asked for files that often hold passwords, source code or backups.
+next_step: If any answered 2xx, treat the content as leaked. Remove the file and change its passwords.
+
+patterns:
+  - '/\.(?:env|git|svn|hg|aws|ssh|htpasswd|htaccess|ds_store|bash_history|docker|npmrc|vscode)\b'
+  - '/web\.config\b'
+  - '/(?:php)?info\.php\b'
+  - '/server-status\b'
+  - '/elmah\.axd'
+  - '/trace\.axd'
+  - '\.(?:sql|bak|old|swp|orig|sqlite3?|mdb)(?:\.(?:gz|zip|bz2))?(?=$|\?)'
+  - '/[\w.-]{1,60}\.(?:php\d?|aspx?|jsp|py|rb|ini|ya?ml|json|xml)(?:~|\.(?:save|dist|tmp))(?=$|\?)'
+  - '/(?:appsettings(?:\.\w{1,30})?|secrets?|credentials)\.(?:json|ya?ml|ini|txt)(?=$|\?)'
+  - '/(?:database|secrets|parameters)\.ya?ml(?=$|\?)'
+  - '/(?:backup|bak|dump|db|database)[-_.][\w.-]{1,60}\.(?:zip|tar|tgz|tar\.gz|rar|7z)(?=$|\?)'
+  - '/(?:backup|dump|db|database|www|site|web|html)\.(?:zip|tar|tgz|tar\.gz|rar|7z)\b'
+
+tests:
+  match:
+    - '/.env'
+    - '/.git/config'
+    - '/db.sql'
+    - '/backup.zip'
+    - '/phpinfo.php'
+    - '/wp-config.php~'
+    - '/config/database.yml'
+    - '/appsettings.json'
+    - '/backup-2026.zip'
+  ignore:
+    - '/assets/config.json'
+    - '/manifest.json'
+    - '/environment'
+    - '/github'
+    - '/blog/sql-tips'

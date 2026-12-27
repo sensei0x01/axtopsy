@@ -1,0 +1,25 @@
+id: cve_2016_4975
+name: Apache mod_userdir header injection
+author: sensei0x01
+severity: medium
+cve: [CVE-2016-4975]
+owasp: [A05, A03]
+cwe: 93
+mitre: [T1190]
+where: [raw_url]
+meaning: Someone put a line break in a user directory address to add their own headers to the redirect.
+next_step: Check whether mod_userdir is on and the Apache version is 2.4.23 or older.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2016-4975
+
+patterns:
+  - '^/(?:~|%7e)[^?]{0,200}%0[ad]'
+
+tests:
+  match:
+    - '/~user%0d%0aX-Test:%201'
+    - '/%7Ebob%0aLocation:%20https://evil.example'
+  ignore:
+    - '/~user/'
+    - '/~user/page?x=%0a'

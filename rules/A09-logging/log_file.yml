@@ -1,0 +1,25 @@
+id: log_file
+name: Log file request
+author: sensei0x01
+severity: medium
+owasp: [A09]
+cwe: 532
+mitre: [T1654]
+where: [url]
+sign_of_success: answered
+meaning: Someone asked for application log files, which can hold sessions, errors and personal data.
+next_step: If any answered 2xx, treat the log's content as leaked.
+
+patterns:
+  - '/(?:access|error|debug|app|application|laravel|production|development|npm-debug)[_-]?log(?:\.\d+)?(?=$|\?)'
+  - '/[\w.-]{1,60}\.log(?:\.\d+)?(?:\.gz)?(?=$|\?)'
+
+tests:
+  match:
+    - '/storage/logs/laravel.log'
+    - '/error_log'
+    - '/logs/access.log.1'
+  ignore:
+    - '/changelog'
+    - '/blog/access-logs'
+    - '/login'

@@ -1,0 +1,26 @@
+id: cve_2026_145705
+name: IIS2Bleed preparation (web.config short name)
+author: sensei0x01
+severity: critical
+cve: [CVE-2026-145705]
+owasp: [A01, A03]
+cwe: 125
+mitre: [T1190, T1552.001]
+where: [url]
+meaning: Someone asked for web.config by its short name. IIS2Bleed uses this to load the file into memory before leaking it.
+next_step: Look for 206 answers to the same client for a static file soon after. If found, replace the machineKey and check for w3wp.exe child processes.
+references:
+  - https://corgea.com/research/nemesiis-cve-2026-142748-aspnet-iis2bleed-cve-2026-105519-december-2026
+  - https://www.offsec.com/blog/iis2bleed-when-an-http-sys-memory-leak-exposes-iis-secrets/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-145705
+
+patterns:
+  - '/web~\d\.con\w?(?=$|[/?])'
+
+tests:
+  match:
+    - '/WEB~1.CON'
+    - '/app/web~1.con?x=1'
+  ignore:
+    - '/web.config.html'
+    - '/web~site/'

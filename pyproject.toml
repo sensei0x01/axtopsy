@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axtopsy"
+description = "An autopsy for your web access logs: forensic triage for Apache, Nginx, IIS and JSON logs"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "sensei0x01" }]
+keywords = ["dfir", "forensics", "log-analysis", "incident-response", "owasp", "mitre-attack"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Logging",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/sensei0x01/axtopsy"
+
+[project.scripts]
+axtopsy = "axtopsy:main"
+
+[tool.setuptools]
+py-modules = ["axtopsy"]
+
+[tool.setuptools.dynamic]
+version = { attr = "axtopsy.VERSION" }
+
+# A new rules folder must be added here, so that pip installs it.
+[tool.setuptools.data-files]
+"share/axtopsy/rules" = ["rules/*.json", "rules/*.txt", "rules/*.yml", "rules/README.md"]
+"share/axtopsy/rules/A01-access-control" = ["rules/A01-access-control/*.yml"]
+"share/axtopsy/rules/A02-misconfiguration" = ["rules/A02-misconfiguration/*.yml"]
+"share/axtopsy/rules/A03-supply-chain" = ["rules/A03-supply-chain/*.yml"]
+"share/axtopsy/rules/A04-cryptography" = ["rules/A04-cryptography/*.yml"]
+"share/axtopsy/rules/A05-injection" = ["rules/A05-injection/*.yml"]
+"share/axtopsy/rules/A06-insecure-design" = ["rules/A06-insecure-design/*.yml"]
+"share/axtopsy/rules/A08-integrity" = ["rules/A08-integrity/*.yml"]
+"share/axtopsy/rules/A09-logging" = ["rules/A09-logging/*.yml"]
+"share/axtopsy/rules/cve" = ["rules/cve/*.md", "rules/cve/*.csv"]
+"share/axtopsy/rules/cve/apache" = ["rules/cve/apache/*.yml"]
+"share/axtopsy/rules/cve/iis" = ["rules/cve/iis/*.yml"]
+"share/axtopsy/rules/cve/nginx" = ["rules/cve/nginx/*.yml"]
+"share/axtopsy/rules/cve/php" = ["rules/cve/php/*.yml"]

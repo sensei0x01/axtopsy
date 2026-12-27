@@ -1,0 +1,26 @@
+id: cve_2019_10098
+name: Apache mod_rewrite open redirect
+author: sensei0x01
+severity: low
+cve: [CVE-2019-10098, CVE-2020-1927]
+owasp: [A01, A03]
+cwe: 601
+mitre: [T1566.002]
+where: [raw_url]
+meaning: Someone used an encoded line break so that a redirect rule would send visitors to another site.
+next_step: Check redirects that build an address from the request, and whether the Apache version is older than 2.4.42.
+references:
+  - https://httpd.apache.org/security/vulnerabilities_24.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2019-10098
+  - https://nvd.nist.gov/vuln/detail/CVE-2020-1927
+
+patterns:
+  - '^/[^?]{0,100}%0a(?:https?:|/|%2f|[\w-]{1,60}\.[a-z]{2,10}(?:$|/))'
+
+tests:
+  match:
+    - '/%0a//evil.example'
+    - '/en/%0ahttps://evil.example/'
+  ignore:
+    - '/a%0ab'
+    - '/search?q=%0a//x.example'
